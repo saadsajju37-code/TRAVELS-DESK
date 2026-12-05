@@ -1,0 +1,1201 @@
+text,intent,queue,priority,group,split
+Could you help me book a flight for tomorrow,booking,Reservations,normal,booking-0,train
+Could you help me book a flight for next week please,booking,Reservations,normal,booking-0,train
+Could you help me book a flight for my upcoming trip urgently,booking,Reservations,normal,booking-0,train
+Could you help me book a flight for a family holiday,booking,Reservations,normal,booking-0,train
+Could you help me book a flight for a business trip please,booking,Reservations,normal,booking-0,train
+Could you help me book a flight before departure urgently,booking,Reservations,normal,booking-0,train
+I need to book a flight for tomorrow,booking,Reservations,normal,booking-0,train
+I need to book a flight for next week please,booking,Reservations,normal,booking-0,train
+I need to book a flight for my upcoming trip urgently,booking,Reservations,normal,booking-0,train
+I need to book a flight for a family holiday,booking,Reservations,normal,booking-0,train
+I need to book a flight for a business trip please,booking,Reservations,normal,booking-0,train
+I need to book a flight before departure urgently,booking,Reservations,normal,booking-0,train
+Please help me book a flight for tomorrow,booking,Reservations,normal,booking-0,train
+Please help me book a flight for next week please,booking,Reservations,normal,booking-0,train
+Please help me book a flight for my upcoming trip urgently,booking,Reservations,normal,booking-0,train
+Please help me book a flight for a family holiday,booking,Reservations,normal,booking-0,train
+Please help me book a flight for a business trip please,booking,Reservations,normal,booking-0,train
+Please help me book a flight before departure urgently,booking,Reservations,normal,booking-0,train
+I would like to book a flight for tomorrow,booking,Reservations,normal,booking-0,train
+I would like to book a flight for next week please,booking,Reservations,normal,booking-0,train
+I would like to book a flight for my upcoming trip urgently,booking,Reservations,normal,booking-0,train
+I would like to book a flight for a family holiday,booking,Reservations,normal,booking-0,train
+I would like to book a flight for a business trip please,booking,Reservations,normal,booking-0,train
+I would like to book a flight before departure urgently,booking,Reservations,normal,booking-0,train
+Can I book a flight for tomorrow,booking,Reservations,normal,booking-0,train
+Can I book a flight for next week please,booking,Reservations,normal,booking-0,train
+Can I book a flight for my upcoming trip urgently,booking,Reservations,normal,booking-0,train
+Can I book a flight for a family holiday,booking,Reservations,normal,booking-0,train
+Can I book a flight for a business trip please,booking,Reservations,normal,booking-0,train
+Can I book a flight before departure urgently,booking,Reservations,normal,booking-0,train
+Could you help me reserve a seat for tomorrow,booking,Reservations,normal,booking-1,train
+Could you help me reserve a seat for next week please,booking,Reservations,normal,booking-1,train
+Could you help me reserve a seat for my upcoming trip urgently,booking,Reservations,normal,booking-1,train
+Could you help me reserve a seat for a family holiday,booking,Reservations,normal,booking-1,train
+Could you help me reserve a seat for a business trip please,booking,Reservations,normal,booking-1,train
+Could you help me reserve a seat before departure urgently,booking,Reservations,normal,booking-1,train
+I need to reserve a seat for tomorrow,booking,Reservations,normal,booking-1,train
+I need to reserve a seat for next week please,booking,Reservations,normal,booking-1,train
+I need to reserve a seat for my upcoming trip urgently,booking,Reservations,normal,booking-1,train
+I need to reserve a seat for a family holiday,booking,Reservations,normal,booking-1,train
+I need to reserve a seat for a business trip please,booking,Reservations,normal,booking-1,train
+I need to reserve a seat before departure urgently,booking,Reservations,normal,booking-1,train
+Please help me reserve a seat for tomorrow,booking,Reservations,normal,booking-1,train
+Please help me reserve a seat for next week please,booking,Reservations,normal,booking-1,train
+Please help me reserve a seat for my upcoming trip urgently,booking,Reservations,normal,booking-1,train
+Please help me reserve a seat for a family holiday,booking,Reservations,normal,booking-1,train
+Please help me reserve a seat for a business trip please,booking,Reservations,normal,booking-1,train
+Please help me reserve a seat before departure urgently,booking,Reservations,normal,booking-1,train
+I would like to reserve a seat for tomorrow,booking,Reservations,normal,booking-1,train
+I would like to reserve a seat for next week please,booking,Reservations,normal,booking-1,train
+I would like to reserve a seat for my upcoming trip urgently,booking,Reservations,normal,booking-1,train
+I would like to reserve a seat for a family holiday,booking,Reservations,normal,booking-1,train
+I would like to reserve a seat for a business trip please,booking,Reservations,normal,booking-1,train
+I would like to reserve a seat before departure urgently,booking,Reservations,normal,booking-1,train
+Can I reserve a seat for tomorrow,booking,Reservations,normal,booking-1,train
+Can I reserve a seat for next week please,booking,Reservations,normal,booking-1,train
+Can I reserve a seat for my upcoming trip urgently,booking,Reservations,normal,booking-1,train
+Can I reserve a seat for a family holiday,booking,Reservations,normal,booking-1,train
+Can I reserve a seat for a business trip please,booking,Reservations,normal,booking-1,train
+Can I reserve a seat before departure urgently,booking,Reservations,normal,booking-1,train
+Could you help me find airfare for tomorrow,booking,Reservations,normal,booking-2,train
+Could you help me find airfare for next week please,booking,Reservations,normal,booking-2,train
+Could you help me find airfare for my upcoming trip urgently,booking,Reservations,normal,booking-2,train
+Could you help me find airfare for a family holiday,booking,Reservations,normal,booking-2,train
+Could you help me find airfare for a business trip please,booking,Reservations,normal,booking-2,train
+Could you help me find airfare before departure urgently,booking,Reservations,normal,booking-2,train
+I need to find airfare for tomorrow,booking,Reservations,normal,booking-2,train
+I need to find airfare for next week please,booking,Reservations,normal,booking-2,train
+I need to find airfare for my upcoming trip urgently,booking,Reservations,normal,booking-2,train
+I need to find airfare for a family holiday,booking,Reservations,normal,booking-2,train
+I need to find airfare for a business trip please,booking,Reservations,normal,booking-2,train
+I need to find airfare before departure urgently,booking,Reservations,normal,booking-2,train
+Please help me find airfare for tomorrow,booking,Reservations,normal,booking-2,train
+Please help me find airfare for next week please,booking,Reservations,normal,booking-2,train
+Please help me find airfare for my upcoming trip urgently,booking,Reservations,normal,booking-2,train
+Please help me find airfare for a family holiday,booking,Reservations,normal,booking-2,train
+Please help me find airfare for a business trip please,booking,Reservations,normal,booking-2,train
+Please help me find airfare before departure urgently,booking,Reservations,normal,booking-2,train
+I would like to find airfare for tomorrow,booking,Reservations,normal,booking-2,train
+I would like to find airfare for next week please,booking,Reservations,normal,booking-2,train
+I would like to find airfare for my upcoming trip urgently,booking,Reservations,normal,booking-2,train
+I would like to find airfare for a family holiday,booking,Reservations,normal,booking-2,train
+I would like to find airfare for a business trip please,booking,Reservations,normal,booking-2,train
+I would like to find airfare before departure urgently,booking,Reservations,normal,booking-2,train
+Can I find airfare for tomorrow,booking,Reservations,normal,booking-2,train
+Can I find airfare for next week please,booking,Reservations,normal,booking-2,train
+Can I find airfare for my upcoming trip urgently,booking,Reservations,normal,booking-2,train
+Can I find airfare for a family holiday,booking,Reservations,normal,booking-2,train
+Can I find airfare for a business trip please,booking,Reservations,normal,booking-2,train
+Can I find airfare before departure urgently,booking,Reservations,normal,booking-2,train
+Could you help me purchase a ticket for tomorrow,booking,Reservations,normal,booking-3,validation
+Could you help me purchase a ticket for next week please,booking,Reservations,normal,booking-3,validation
+Could you help me purchase a ticket for my upcoming trip urgently,booking,Reservations,normal,booking-3,validation
+Could you help me purchase a ticket for a family holiday,booking,Reservations,normal,booking-3,validation
+Could you help me purchase a ticket for a business trip please,booking,Reservations,normal,booking-3,validation
+Could you help me purchase a ticket before departure urgently,booking,Reservations,normal,booking-3,validation
+I need to purchase a ticket for tomorrow,booking,Reservations,normal,booking-3,validation
+I need to purchase a ticket for next week please,booking,Reservations,normal,booking-3,validation
+I need to purchase a ticket for my upcoming trip urgently,booking,Reservations,normal,booking-3,validation
+I need to purchase a ticket for a family holiday,booking,Reservations,normal,booking-3,validation
+I need to purchase a ticket for a business trip please,booking,Reservations,normal,booking-3,validation
+I need to purchase a ticket before departure urgently,booking,Reservations,normal,booking-3,validation
+Please help me purchase a ticket for tomorrow,booking,Reservations,normal,booking-3,validation
+Please help me purchase a ticket for next week please,booking,Reservations,normal,booking-3,validation
+Please help me purchase a ticket for my upcoming trip urgently,booking,Reservations,normal,booking-3,validation
+Please help me purchase a ticket for a family holiday,booking,Reservations,normal,booking-3,validation
+Please help me purchase a ticket for a business trip please,booking,Reservations,normal,booking-3,validation
+Please help me purchase a ticket before departure urgently,booking,Reservations,normal,booking-3,validation
+I would like to purchase a ticket for tomorrow,booking,Reservations,normal,booking-3,validation
+I would like to purchase a ticket for next week please,booking,Reservations,normal,booking-3,validation
+I would like to purchase a ticket for my upcoming trip urgently,booking,Reservations,normal,booking-3,validation
+I would like to purchase a ticket for a family holiday,booking,Reservations,normal,booking-3,validation
+I would like to purchase a ticket for a business trip please,booking,Reservations,normal,booking-3,validation
+I would like to purchase a ticket before departure urgently,booking,Reservations,normal,booking-3,validation
+Can I purchase a ticket for tomorrow,booking,Reservations,normal,booking-3,validation
+Can I purchase a ticket for next week please,booking,Reservations,normal,booking-3,validation
+Can I purchase a ticket for my upcoming trip urgently,booking,Reservations,normal,booking-3,validation
+Can I purchase a ticket for a family holiday,booking,Reservations,normal,booking-3,validation
+Can I purchase a ticket for a business trip please,booking,Reservations,normal,booking-3,validation
+Can I purchase a ticket before departure urgently,booking,Reservations,normal,booking-3,validation
+Could you help me check flight availability for tomorrow,booking,Reservations,normal,booking-4,test
+Could you help me check flight availability for next week please,booking,Reservations,normal,booking-4,test
+Could you help me check flight availability for my upcoming trip urgently,booking,Reservations,normal,booking-4,test
+Could you help me check flight availability for a family holiday,booking,Reservations,normal,booking-4,test
+Could you help me check flight availability for a business trip please,booking,Reservations,normal,booking-4,test
+Could you help me check flight availability before departure urgently,booking,Reservations,normal,booking-4,test
+I need to check flight availability for tomorrow,booking,Reservations,normal,booking-4,test
+I need to check flight availability for next week please,booking,Reservations,normal,booking-4,test
+I need to check flight availability for my upcoming trip urgently,booking,Reservations,normal,booking-4,test
+I need to check flight availability for a family holiday,booking,Reservations,normal,booking-4,test
+I need to check flight availability for a business trip please,booking,Reservations,normal,booking-4,test
+I need to check flight availability before departure urgently,booking,Reservations,normal,booking-4,test
+Please help me check flight availability for tomorrow,booking,Reservations,normal,booking-4,test
+Please help me check flight availability for next week please,booking,Reservations,normal,booking-4,test
+Please help me check flight availability for my upcoming trip urgently,booking,Reservations,normal,booking-4,test
+Please help me check flight availability for a family holiday,booking,Reservations,normal,booking-4,test
+Please help me check flight availability for a business trip please,booking,Reservations,normal,booking-4,test
+Please help me check flight availability before departure urgently,booking,Reservations,normal,booking-4,test
+I would like to check flight availability for tomorrow,booking,Reservations,normal,booking-4,test
+I would like to check flight availability for next week please,booking,Reservations,normal,booking-4,test
+I would like to check flight availability for my upcoming trip urgently,booking,Reservations,normal,booking-4,test
+I would like to check flight availability for a family holiday,booking,Reservations,normal,booking-4,test
+I would like to check flight availability for a business trip please,booking,Reservations,normal,booking-4,test
+I would like to check flight availability before departure urgently,booking,Reservations,normal,booking-4,test
+Can I check flight availability for tomorrow,booking,Reservations,normal,booking-4,test
+Can I check flight availability for next week please,booking,Reservations,normal,booking-4,test
+Can I check flight availability for my upcoming trip urgently,booking,Reservations,normal,booking-4,test
+Can I check flight availability for a family holiday,booking,Reservations,normal,booking-4,test
+Can I check flight availability for a business trip please,booking,Reservations,normal,booking-4,test
+Can I check flight availability before departure urgently,booking,Reservations,normal,booking-4,test
+Could you help me change my travel date for tomorrow,amendment,Amendments,normal,amendment-0,train
+Could you help me change my travel date for next week please,amendment,Amendments,normal,amendment-0,train
+Could you help me change my travel date for my upcoming trip urgently,amendment,Amendments,normal,amendment-0,train
+Could you help me change my travel date for a family holiday,amendment,Amendments,normal,amendment-0,train
+Could you help me change my travel date for a business trip please,amendment,Amendments,normal,amendment-0,train
+Could you help me change my travel date before departure urgently,amendment,Amendments,normal,amendment-0,train
+I need to change my travel date for tomorrow,amendment,Amendments,normal,amendment-0,train
+I need to change my travel date for next week please,amendment,Amendments,normal,amendment-0,train
+I need to change my travel date for my upcoming trip urgently,amendment,Amendments,normal,amendment-0,train
+I need to change my travel date for a family holiday,amendment,Amendments,normal,amendment-0,train
+I need to change my travel date for a business trip please,amendment,Amendments,normal,amendment-0,train
+I need to change my travel date before departure urgently,amendment,Amendments,normal,amendment-0,train
+Please help me change my travel date for tomorrow,amendment,Amendments,normal,amendment-0,train
+Please help me change my travel date for next week please,amendment,Amendments,normal,amendment-0,train
+Please help me change my travel date for my upcoming trip urgently,amendment,Amendments,normal,amendment-0,train
+Please help me change my travel date for a family holiday,amendment,Amendments,normal,amendment-0,train
+Please help me change my travel date for a business trip please,amendment,Amendments,normal,amendment-0,train
+Please help me change my travel date before departure urgently,amendment,Amendments,normal,amendment-0,train
+I would like to change my travel date for tomorrow,amendment,Amendments,normal,amendment-0,train
+I would like to change my travel date for next week please,amendment,Amendments,normal,amendment-0,train
+I would like to change my travel date for my upcoming trip urgently,amendment,Amendments,normal,amendment-0,train
+I would like to change my travel date for a family holiday,amendment,Amendments,normal,amendment-0,train
+I would like to change my travel date for a business trip please,amendment,Amendments,normal,amendment-0,train
+I would like to change my travel date before departure urgently,amendment,Amendments,normal,amendment-0,train
+Can I change my travel date for tomorrow,amendment,Amendments,normal,amendment-0,train
+Can I change my travel date for next week please,amendment,Amendments,normal,amendment-0,train
+Can I change my travel date for my upcoming trip urgently,amendment,Amendments,normal,amendment-0,train
+Can I change my travel date for a family holiday,amendment,Amendments,normal,amendment-0,train
+Can I change my travel date for a business trip please,amendment,Amendments,normal,amendment-0,train
+Can I change my travel date before departure urgently,amendment,Amendments,normal,amendment-0,train
+Could you help me reschedule my flight for tomorrow,amendment,Amendments,normal,amendment-1,train
+Could you help me reschedule my flight for next week please,amendment,Amendments,normal,amendment-1,train
+Could you help me reschedule my flight for my upcoming trip urgently,amendment,Amendments,normal,amendment-1,train
+Could you help me reschedule my flight for a family holiday,amendment,Amendments,normal,amendment-1,train
+Could you help me reschedule my flight for a business trip please,amendment,Amendments,normal,amendment-1,train
+Could you help me reschedule my flight before departure urgently,amendment,Amendments,normal,amendment-1,train
+I need to reschedule my flight for tomorrow,amendment,Amendments,normal,amendment-1,train
+I need to reschedule my flight for next week please,amendment,Amendments,normal,amendment-1,train
+I need to reschedule my flight for my upcoming trip urgently,amendment,Amendments,normal,amendment-1,train
+I need to reschedule my flight for a family holiday,amendment,Amendments,normal,amendment-1,train
+I need to reschedule my flight for a business trip please,amendment,Amendments,normal,amendment-1,train
+I need to reschedule my flight before departure urgently,amendment,Amendments,normal,amendment-1,train
+Please help me reschedule my flight for tomorrow,amendment,Amendments,normal,amendment-1,train
+Please help me reschedule my flight for next week please,amendment,Amendments,normal,amendment-1,train
+Please help me reschedule my flight for my upcoming trip urgently,amendment,Amendments,normal,amendment-1,train
+Please help me reschedule my flight for a family holiday,amendment,Amendments,normal,amendment-1,train
+Please help me reschedule my flight for a business trip please,amendment,Amendments,normal,amendment-1,train
+Please help me reschedule my flight before departure urgently,amendment,Amendments,normal,amendment-1,train
+I would like to reschedule my flight for tomorrow,amendment,Amendments,normal,amendment-1,train
+I would like to reschedule my flight for next week please,amendment,Amendments,normal,amendment-1,train
+I would like to reschedule my flight for my upcoming trip urgently,amendment,Amendments,normal,amendment-1,train
+I would like to reschedule my flight for a family holiday,amendment,Amendments,normal,amendment-1,train
+I would like to reschedule my flight for a business trip please,amendment,Amendments,normal,amendment-1,train
+I would like to reschedule my flight before departure urgently,amendment,Amendments,normal,amendment-1,train
+Can I reschedule my flight for tomorrow,amendment,Amendments,normal,amendment-1,train
+Can I reschedule my flight for next week please,amendment,Amendments,normal,amendment-1,train
+Can I reschedule my flight for my upcoming trip urgently,amendment,Amendments,normal,amendment-1,train
+Can I reschedule my flight for a family holiday,amendment,Amendments,normal,amendment-1,train
+Can I reschedule my flight for a business trip please,amendment,Amendments,normal,amendment-1,train
+Can I reschedule my flight before departure urgently,amendment,Amendments,normal,amendment-1,train
+Could you help me modify the itinerary for tomorrow,amendment,Amendments,normal,amendment-2,train
+Could you help me modify the itinerary for next week please,amendment,Amendments,normal,amendment-2,train
+Could you help me modify the itinerary for my upcoming trip urgently,amendment,Amendments,normal,amendment-2,train
+Could you help me modify the itinerary for a family holiday,amendment,Amendments,normal,amendment-2,train
+Could you help me modify the itinerary for a business trip please,amendment,Amendments,normal,amendment-2,train
+Could you help me modify the itinerary before departure urgently,amendment,Amendments,normal,amendment-2,train
+I need to modify the itinerary for tomorrow,amendment,Amendments,normal,amendment-2,train
+I need to modify the itinerary for next week please,amendment,Amendments,normal,amendment-2,train
+I need to modify the itinerary for my upcoming trip urgently,amendment,Amendments,normal,amendment-2,train
+I need to modify the itinerary for a family holiday,amendment,Amendments,normal,amendment-2,train
+I need to modify the itinerary for a business trip please,amendment,Amendments,normal,amendment-2,train
+I need to modify the itinerary before departure urgently,amendment,Amendments,normal,amendment-2,train
+Please help me modify the itinerary for tomorrow,amendment,Amendments,normal,amendment-2,train
+Please help me modify the itinerary for next week please,amendment,Amendments,normal,amendment-2,train
+Please help me modify the itinerary for my upcoming trip urgently,amendment,Amendments,normal,amendment-2,train
+Please help me modify the itinerary for a family holiday,amendment,Amendments,normal,amendment-2,train
+Please help me modify the itinerary for a business trip please,amendment,Amendments,normal,amendment-2,train
+Please help me modify the itinerary before departure urgently,amendment,Amendments,normal,amendment-2,train
+I would like to modify the itinerary for tomorrow,amendment,Amendments,normal,amendment-2,train
+I would like to modify the itinerary for next week please,amendment,Amendments,normal,amendment-2,train
+I would like to modify the itinerary for my upcoming trip urgently,amendment,Amendments,normal,amendment-2,train
+I would like to modify the itinerary for a family holiday,amendment,Amendments,normal,amendment-2,train
+I would like to modify the itinerary for a business trip please,amendment,Amendments,normal,amendment-2,train
+I would like to modify the itinerary before departure urgently,amendment,Amendments,normal,amendment-2,train
+Can I modify the itinerary for tomorrow,amendment,Amendments,normal,amendment-2,train
+Can I modify the itinerary for next week please,amendment,Amendments,normal,amendment-2,train
+Can I modify the itinerary for my upcoming trip urgently,amendment,Amendments,normal,amendment-2,train
+Can I modify the itinerary for a family holiday,amendment,Amendments,normal,amendment-2,train
+Can I modify the itinerary for a business trip please,amendment,Amendments,normal,amendment-2,train
+Can I modify the itinerary before departure urgently,amendment,Amendments,normal,amendment-2,train
+Could you help me move my departure for tomorrow,amendment,Amendments,normal,amendment-3,validation
+Could you help me move my departure for next week please,amendment,Amendments,normal,amendment-3,validation
+Could you help me move my departure for my upcoming trip urgently,amendment,Amendments,normal,amendment-3,validation
+Could you help me move my departure for a family holiday,amendment,Amendments,normal,amendment-3,validation
+Could you help me move my departure for a business trip please,amendment,Amendments,normal,amendment-3,validation
+Could you help me move my departure before departure urgently,amendment,Amendments,normal,amendment-3,validation
+I need to move my departure for tomorrow,amendment,Amendments,normal,amendment-3,validation
+I need to move my departure for next week please,amendment,Amendments,normal,amendment-3,validation
+I need to move my departure for my upcoming trip urgently,amendment,Amendments,normal,amendment-3,validation
+I need to move my departure for a family holiday,amendment,Amendments,normal,amendment-3,validation
+I need to move my departure for a business trip please,amendment,Amendments,normal,amendment-3,validation
+I need to move my departure before departure urgently,amendment,Amendments,normal,amendment-3,validation
+Please help me move my departure for tomorrow,amendment,Amendments,normal,amendment-3,validation
+Please help me move my departure for next week please,amendment,Amendments,normal,amendment-3,validation
+Please help me move my departure for my upcoming trip urgently,amendment,Amendments,normal,amendment-3,validation
+Please help me move my departure for a family holiday,amendment,Amendments,normal,amendment-3,validation
+Please help me move my departure for a business trip please,amendment,Amendments,normal,amendment-3,validation
+Please help me move my departure before departure urgently,amendment,Amendments,normal,amendment-3,validation
+I would like to move my departure for tomorrow,amendment,Amendments,normal,amendment-3,validation
+I would like to move my departure for next week please,amendment,Amendments,normal,amendment-3,validation
+I would like to move my departure for my upcoming trip urgently,amendment,Amendments,normal,amendment-3,validation
+I would like to move my departure for a family holiday,amendment,Amendments,normal,amendment-3,validation
+I would like to move my departure for a business trip please,amendment,Amendments,normal,amendment-3,validation
+I would like to move my departure before departure urgently,amendment,Amendments,normal,amendment-3,validation
+Can I move my departure for tomorrow,amendment,Amendments,normal,amendment-3,validation
+Can I move my departure for next week please,amendment,Amendments,normal,amendment-3,validation
+Can I move my departure for my upcoming trip urgently,amendment,Amendments,normal,amendment-3,validation
+Can I move my departure for a family holiday,amendment,Amendments,normal,amendment-3,validation
+Can I move my departure for a business trip please,amendment,Amendments,normal,amendment-3,validation
+Can I move my departure before departure urgently,amendment,Amendments,normal,amendment-3,validation
+Could you help me correct my reservation for tomorrow,amendment,Amendments,normal,amendment-4,test
+Could you help me correct my reservation for next week please,amendment,Amendments,normal,amendment-4,test
+Could you help me correct my reservation for my upcoming trip urgently,amendment,Amendments,normal,amendment-4,test
+Could you help me correct my reservation for a family holiday,amendment,Amendments,normal,amendment-4,test
+Could you help me correct my reservation for a business trip please,amendment,Amendments,normal,amendment-4,test
+Could you help me correct my reservation before departure urgently,amendment,Amendments,normal,amendment-4,test
+I need to correct my reservation for tomorrow,amendment,Amendments,normal,amendment-4,test
+I need to correct my reservation for next week please,amendment,Amendments,normal,amendment-4,test
+I need to correct my reservation for my upcoming trip urgently,amendment,Amendments,normal,amendment-4,test
+I need to correct my reservation for a family holiday,amendment,Amendments,normal,amendment-4,test
+I need to correct my reservation for a business trip please,amendment,Amendments,normal,amendment-4,test
+I need to correct my reservation before departure urgently,amendment,Amendments,normal,amendment-4,test
+Please help me correct my reservation for tomorrow,amendment,Amendments,normal,amendment-4,test
+Please help me correct my reservation for next week please,amendment,Amendments,normal,amendment-4,test
+Please help me correct my reservation for my upcoming trip urgently,amendment,Amendments,normal,amendment-4,test
+Please help me correct my reservation for a family holiday,amendment,Amendments,normal,amendment-4,test
+Please help me correct my reservation for a business trip please,amendment,Amendments,normal,amendment-4,test
+Please help me correct my reservation before departure urgently,amendment,Amendments,normal,amendment-4,test
+I would like to correct my reservation for tomorrow,amendment,Amendments,normal,amendment-4,test
+I would like to correct my reservation for next week please,amendment,Amendments,normal,amendment-4,test
+I would like to correct my reservation for my upcoming trip urgently,amendment,Amendments,normal,amendment-4,test
+I would like to correct my reservation for a family holiday,amendment,Amendments,normal,amendment-4,test
+I would like to correct my reservation for a business trip please,amendment,Amendments,normal,amendment-4,test
+I would like to correct my reservation before departure urgently,amendment,Amendments,normal,amendment-4,test
+Can I correct my reservation for tomorrow,amendment,Amendments,normal,amendment-4,test
+Can I correct my reservation for next week please,amendment,Amendments,normal,amendment-4,test
+Can I correct my reservation for my upcoming trip urgently,amendment,Amendments,normal,amendment-4,test
+Can I correct my reservation for a family holiday,amendment,Amendments,normal,amendment-4,test
+Can I correct my reservation for a business trip please,amendment,Amendments,normal,amendment-4,test
+Can I correct my reservation before departure urgently,amendment,Amendments,normal,amendment-4,test
+Could you help me cancel my reservation for tomorrow,cancellation,Cancellations,normal,cancellation-0,train
+Could you help me cancel my reservation for next week please,cancellation,Cancellations,normal,cancellation-0,train
+Could you help me cancel my reservation for my upcoming trip urgently,cancellation,Cancellations,normal,cancellation-0,train
+Could you help me cancel my reservation for a family holiday,cancellation,Cancellations,normal,cancellation-0,train
+Could you help me cancel my reservation for a business trip please,cancellation,Cancellations,normal,cancellation-0,train
+Could you help me cancel my reservation before departure urgently,cancellation,Cancellations,normal,cancellation-0,train
+I need to cancel my reservation for tomorrow,cancellation,Cancellations,normal,cancellation-0,train
+I need to cancel my reservation for next week please,cancellation,Cancellations,normal,cancellation-0,train
+I need to cancel my reservation for my upcoming trip urgently,cancellation,Cancellations,normal,cancellation-0,train
+I need to cancel my reservation for a family holiday,cancellation,Cancellations,normal,cancellation-0,train
+I need to cancel my reservation for a business trip please,cancellation,Cancellations,normal,cancellation-0,train
+I need to cancel my reservation before departure urgently,cancellation,Cancellations,normal,cancellation-0,train
+Please help me cancel my reservation for tomorrow,cancellation,Cancellations,normal,cancellation-0,train
+Please help me cancel my reservation for next week please,cancellation,Cancellations,normal,cancellation-0,train
+Please help me cancel my reservation for my upcoming trip urgently,cancellation,Cancellations,normal,cancellation-0,train
+Please help me cancel my reservation for a family holiday,cancellation,Cancellations,normal,cancellation-0,train
+Please help me cancel my reservation for a business trip please,cancellation,Cancellations,normal,cancellation-0,train
+Please help me cancel my reservation before departure urgently,cancellation,Cancellations,normal,cancellation-0,train
+I would like to cancel my reservation for tomorrow,cancellation,Cancellations,normal,cancellation-0,train
+I would like to cancel my reservation for next week please,cancellation,Cancellations,normal,cancellation-0,train
+I would like to cancel my reservation for my upcoming trip urgently,cancellation,Cancellations,normal,cancellation-0,train
+I would like to cancel my reservation for a family holiday,cancellation,Cancellations,normal,cancellation-0,train
+I would like to cancel my reservation for a business trip please,cancellation,Cancellations,normal,cancellation-0,train
+I would like to cancel my reservation before departure urgently,cancellation,Cancellations,normal,cancellation-0,train
+Can I cancel my reservation for tomorrow,cancellation,Cancellations,normal,cancellation-0,train
+Can I cancel my reservation for next week please,cancellation,Cancellations,normal,cancellation-0,train
+Can I cancel my reservation for my upcoming trip urgently,cancellation,Cancellations,normal,cancellation-0,train
+Can I cancel my reservation for a family holiday,cancellation,Cancellations,normal,cancellation-0,train
+Can I cancel my reservation for a business trip please,cancellation,Cancellations,normal,cancellation-0,train
+Can I cancel my reservation before departure urgently,cancellation,Cancellations,normal,cancellation-0,train
+Could you help me withdraw my booking for tomorrow,cancellation,Cancellations,normal,cancellation-1,train
+Could you help me withdraw my booking for next week please,cancellation,Cancellations,normal,cancellation-1,train
+Could you help me withdraw my booking for my upcoming trip urgently,cancellation,Cancellations,normal,cancellation-1,train
+Could you help me withdraw my booking for a family holiday,cancellation,Cancellations,normal,cancellation-1,train
+Could you help me withdraw my booking for a business trip please,cancellation,Cancellations,normal,cancellation-1,train
+Could you help me withdraw my booking before departure urgently,cancellation,Cancellations,normal,cancellation-1,train
+I need to withdraw my booking for tomorrow,cancellation,Cancellations,normal,cancellation-1,train
+I need to withdraw my booking for next week please,cancellation,Cancellations,normal,cancellation-1,train
+I need to withdraw my booking for my upcoming trip urgently,cancellation,Cancellations,normal,cancellation-1,train
+I need to withdraw my booking for a family holiday,cancellation,Cancellations,normal,cancellation-1,train
+I need to withdraw my booking for a business trip please,cancellation,Cancellations,normal,cancellation-1,train
+I need to withdraw my booking before departure urgently,cancellation,Cancellations,normal,cancellation-1,train
+Please help me withdraw my booking for tomorrow,cancellation,Cancellations,normal,cancellation-1,train
+Please help me withdraw my booking for next week please,cancellation,Cancellations,normal,cancellation-1,train
+Please help me withdraw my booking for my upcoming trip urgently,cancellation,Cancellations,normal,cancellation-1,train
+Please help me withdraw my booking for a family holiday,cancellation,Cancellations,normal,cancellation-1,train
+Please help me withdraw my booking for a business trip please,cancellation,Cancellations,normal,cancellation-1,train
+Please help me withdraw my booking before departure urgently,cancellation,Cancellations,normal,cancellation-1,train
+I would like to withdraw my booking for tomorrow,cancellation,Cancellations,normal,cancellation-1,train
+I would like to withdraw my booking for next week please,cancellation,Cancellations,normal,cancellation-1,train
+I would like to withdraw my booking for my upcoming trip urgently,cancellation,Cancellations,normal,cancellation-1,train
+I would like to withdraw my booking for a family holiday,cancellation,Cancellations,normal,cancellation-1,train
+I would like to withdraw my booking for a business trip please,cancellation,Cancellations,normal,cancellation-1,train
+I would like to withdraw my booking before departure urgently,cancellation,Cancellations,normal,cancellation-1,train
+Can I withdraw my booking for tomorrow,cancellation,Cancellations,normal,cancellation-1,train
+Can I withdraw my booking for next week please,cancellation,Cancellations,normal,cancellation-1,train
+Can I withdraw my booking for my upcoming trip urgently,cancellation,Cancellations,normal,cancellation-1,train
+Can I withdraw my booking for a family holiday,cancellation,Cancellations,normal,cancellation-1,train
+Can I withdraw my booking for a business trip please,cancellation,Cancellations,normal,cancellation-1,train
+Can I withdraw my booking before departure urgently,cancellation,Cancellations,normal,cancellation-1,train
+Could you help me call off my trip for tomorrow,cancellation,Cancellations,normal,cancellation-2,train
+Could you help me call off my trip for next week please,cancellation,Cancellations,normal,cancellation-2,train
+Could you help me call off my trip for my upcoming trip urgently,cancellation,Cancellations,normal,cancellation-2,train
+Could you help me call off my trip for a family holiday,cancellation,Cancellations,normal,cancellation-2,train
+Could you help me call off my trip for a business trip please,cancellation,Cancellations,normal,cancellation-2,train
+Could you help me call off my trip before departure urgently,cancellation,Cancellations,normal,cancellation-2,train
+I need to call off my trip for tomorrow,cancellation,Cancellations,normal,cancellation-2,train
+I need to call off my trip for next week please,cancellation,Cancellations,normal,cancellation-2,train
+I need to call off my trip for my upcoming trip urgently,cancellation,Cancellations,normal,cancellation-2,train
+I need to call off my trip for a family holiday,cancellation,Cancellations,normal,cancellation-2,train
+I need to call off my trip for a business trip please,cancellation,Cancellations,normal,cancellation-2,train
+I need to call off my trip before departure urgently,cancellation,Cancellations,normal,cancellation-2,train
+Please help me call off my trip for tomorrow,cancellation,Cancellations,normal,cancellation-2,train
+Please help me call off my trip for next week please,cancellation,Cancellations,normal,cancellation-2,train
+Please help me call off my trip for my upcoming trip urgently,cancellation,Cancellations,normal,cancellation-2,train
+Please help me call off my trip for a family holiday,cancellation,Cancellations,normal,cancellation-2,train
+Please help me call off my trip for a business trip please,cancellation,Cancellations,normal,cancellation-2,train
+Please help me call off my trip before departure urgently,cancellation,Cancellations,normal,cancellation-2,train
+I would like to call off my trip for tomorrow,cancellation,Cancellations,normal,cancellation-2,train
+I would like to call off my trip for next week please,cancellation,Cancellations,normal,cancellation-2,train
+I would like to call off my trip for my upcoming trip urgently,cancellation,Cancellations,normal,cancellation-2,train
+I would like to call off my trip for a family holiday,cancellation,Cancellations,normal,cancellation-2,train
+I would like to call off my trip for a business trip please,cancellation,Cancellations,normal,cancellation-2,train
+I would like to call off my trip before departure urgently,cancellation,Cancellations,normal,cancellation-2,train
+Can I call off my trip for tomorrow,cancellation,Cancellations,normal,cancellation-2,train
+Can I call off my trip for next week please,cancellation,Cancellations,normal,cancellation-2,train
+Can I call off my trip for my upcoming trip urgently,cancellation,Cancellations,normal,cancellation-2,train
+Can I call off my trip for a family holiday,cancellation,Cancellations,normal,cancellation-2,train
+Can I call off my trip for a business trip please,cancellation,Cancellations,normal,cancellation-2,train
+Can I call off my trip before departure urgently,cancellation,Cancellations,normal,cancellation-2,train
+Could you help me cancel the flight ticket for tomorrow,cancellation,Cancellations,normal,cancellation-3,validation
+Could you help me cancel the flight ticket for next week please,cancellation,Cancellations,normal,cancellation-3,validation
+Could you help me cancel the flight ticket for my upcoming trip urgently,cancellation,Cancellations,normal,cancellation-3,validation
+Could you help me cancel the flight ticket for a family holiday,cancellation,Cancellations,normal,cancellation-3,validation
+Could you help me cancel the flight ticket for a business trip please,cancellation,Cancellations,normal,cancellation-3,validation
+Could you help me cancel the flight ticket before departure urgently,cancellation,Cancellations,normal,cancellation-3,validation
+I need to cancel the flight ticket for tomorrow,cancellation,Cancellations,normal,cancellation-3,validation
+I need to cancel the flight ticket for next week please,cancellation,Cancellations,normal,cancellation-3,validation
+I need to cancel the flight ticket for my upcoming trip urgently,cancellation,Cancellations,normal,cancellation-3,validation
+I need to cancel the flight ticket for a family holiday,cancellation,Cancellations,normal,cancellation-3,validation
+I need to cancel the flight ticket for a business trip please,cancellation,Cancellations,normal,cancellation-3,validation
+I need to cancel the flight ticket before departure urgently,cancellation,Cancellations,normal,cancellation-3,validation
+Please help me cancel the flight ticket for tomorrow,cancellation,Cancellations,normal,cancellation-3,validation
+Please help me cancel the flight ticket for next week please,cancellation,Cancellations,normal,cancellation-3,validation
+Please help me cancel the flight ticket for my upcoming trip urgently,cancellation,Cancellations,normal,cancellation-3,validation
+Please help me cancel the flight ticket for a family holiday,cancellation,Cancellations,normal,cancellation-3,validation
+Please help me cancel the flight ticket for a business trip please,cancellation,Cancellations,normal,cancellation-3,validation
+Please help me cancel the flight ticket before departure urgently,cancellation,Cancellations,normal,cancellation-3,validation
+I would like to cancel the flight ticket for tomorrow,cancellation,Cancellations,normal,cancellation-3,validation
+I would like to cancel the flight ticket for next week please,cancellation,Cancellations,normal,cancellation-3,validation
+I would like to cancel the flight ticket for my upcoming trip urgently,cancellation,Cancellations,normal,cancellation-3,validation
+I would like to cancel the flight ticket for a family holiday,cancellation,Cancellations,normal,cancellation-3,validation
+I would like to cancel the flight ticket for a business trip please,cancellation,Cancellations,normal,cancellation-3,validation
+I would like to cancel the flight ticket before departure urgently,cancellation,Cancellations,normal,cancellation-3,validation
+Can I cancel the flight ticket for tomorrow,cancellation,Cancellations,normal,cancellation-3,validation
+Can I cancel the flight ticket for next week please,cancellation,Cancellations,normal,cancellation-3,validation
+Can I cancel the flight ticket for my upcoming trip urgently,cancellation,Cancellations,normal,cancellation-3,validation
+Can I cancel the flight ticket for a family holiday,cancellation,Cancellations,normal,cancellation-3,validation
+Can I cancel the flight ticket for a business trip please,cancellation,Cancellations,normal,cancellation-3,validation
+Can I cancel the flight ticket before departure urgently,cancellation,Cancellations,normal,cancellation-3,validation
+Could you help me terminate my itinerary for tomorrow,cancellation,Cancellations,normal,cancellation-4,test
+Could you help me terminate my itinerary for next week please,cancellation,Cancellations,normal,cancellation-4,test
+Could you help me terminate my itinerary for my upcoming trip urgently,cancellation,Cancellations,normal,cancellation-4,test
+Could you help me terminate my itinerary for a family holiday,cancellation,Cancellations,normal,cancellation-4,test
+Could you help me terminate my itinerary for a business trip please,cancellation,Cancellations,normal,cancellation-4,test
+Could you help me terminate my itinerary before departure urgently,cancellation,Cancellations,normal,cancellation-4,test
+I need to terminate my itinerary for tomorrow,cancellation,Cancellations,normal,cancellation-4,test
+I need to terminate my itinerary for next week please,cancellation,Cancellations,normal,cancellation-4,test
+I need to terminate my itinerary for my upcoming trip urgently,cancellation,Cancellations,normal,cancellation-4,test
+I need to terminate my itinerary for a family holiday,cancellation,Cancellations,normal,cancellation-4,test
+I need to terminate my itinerary for a business trip please,cancellation,Cancellations,normal,cancellation-4,test
+I need to terminate my itinerary before departure urgently,cancellation,Cancellations,normal,cancellation-4,test
+Please help me terminate my itinerary for tomorrow,cancellation,Cancellations,normal,cancellation-4,test
+Please help me terminate my itinerary for next week please,cancellation,Cancellations,normal,cancellation-4,test
+Please help me terminate my itinerary for my upcoming trip urgently,cancellation,Cancellations,normal,cancellation-4,test
+Please help me terminate my itinerary for a family holiday,cancellation,Cancellations,normal,cancellation-4,test
+Please help me terminate my itinerary for a business trip please,cancellation,Cancellations,normal,cancellation-4,test
+Please help me terminate my itinerary before departure urgently,cancellation,Cancellations,normal,cancellation-4,test
+I would like to terminate my itinerary for tomorrow,cancellation,Cancellations,normal,cancellation-4,test
+I would like to terminate my itinerary for next week please,cancellation,Cancellations,normal,cancellation-4,test
+I would like to terminate my itinerary for my upcoming trip urgently,cancellation,Cancellations,normal,cancellation-4,test
+I would like to terminate my itinerary for a family holiday,cancellation,Cancellations,normal,cancellation-4,test
+I would like to terminate my itinerary for a business trip please,cancellation,Cancellations,normal,cancellation-4,test
+I would like to terminate my itinerary before departure urgently,cancellation,Cancellations,normal,cancellation-4,test
+Can I terminate my itinerary for tomorrow,cancellation,Cancellations,normal,cancellation-4,test
+Can I terminate my itinerary for next week please,cancellation,Cancellations,normal,cancellation-4,test
+Can I terminate my itinerary for my upcoming trip urgently,cancellation,Cancellations,normal,cancellation-4,test
+Can I terminate my itinerary for a family holiday,cancellation,Cancellations,normal,cancellation-4,test
+Can I terminate my itinerary for a business trip please,cancellation,Cancellations,normal,cancellation-4,test
+Can I terminate my itinerary before departure urgently,cancellation,Cancellations,normal,cancellation-4,test
+Could you help me request a refund for tomorrow,refund,Finance,normal,refund-0,train
+Could you help me request a refund for next week please,refund,Finance,normal,refund-0,train
+Could you help me request a refund for my upcoming trip urgently,refund,Finance,normal,refund-0,train
+Could you help me request a refund for a family holiday,refund,Finance,normal,refund-0,train
+Could you help me request a refund for a business trip please,refund,Finance,normal,refund-0,train
+Could you help me request a refund before departure urgently,refund,Finance,normal,refund-0,train
+I need to request a refund for tomorrow,refund,Finance,normal,refund-0,train
+I need to request a refund for next week please,refund,Finance,normal,refund-0,train
+I need to request a refund for my upcoming trip urgently,refund,Finance,normal,refund-0,train
+I need to request a refund for a family holiday,refund,Finance,normal,refund-0,train
+I need to request a refund for a business trip please,refund,Finance,normal,refund-0,train
+I need to request a refund before departure urgently,refund,Finance,normal,refund-0,train
+Please help me request a refund for tomorrow,refund,Finance,normal,refund-0,train
+Please help me request a refund for next week please,refund,Finance,normal,refund-0,train
+Please help me request a refund for my upcoming trip urgently,refund,Finance,normal,refund-0,train
+Please help me request a refund for a family holiday,refund,Finance,normal,refund-0,train
+Please help me request a refund for a business trip please,refund,Finance,normal,refund-0,train
+Please help me request a refund before departure urgently,refund,Finance,normal,refund-0,train
+I would like to request a refund for tomorrow,refund,Finance,normal,refund-0,train
+I would like to request a refund for next week please,refund,Finance,normal,refund-0,train
+I would like to request a refund for my upcoming trip urgently,refund,Finance,normal,refund-0,train
+I would like to request a refund for a family holiday,refund,Finance,normal,refund-0,train
+I would like to request a refund for a business trip please,refund,Finance,normal,refund-0,train
+I would like to request a refund before departure urgently,refund,Finance,normal,refund-0,train
+Can I request a refund for tomorrow,refund,Finance,normal,refund-0,train
+Can I request a refund for next week please,refund,Finance,normal,refund-0,train
+Can I request a refund for my upcoming trip urgently,refund,Finance,normal,refund-0,train
+Can I request a refund for a family holiday,refund,Finance,normal,refund-0,train
+Can I request a refund for a business trip please,refund,Finance,normal,refund-0,train
+Can I request a refund before departure urgently,refund,Finance,normal,refund-0,train
+Could you help me get my money back for tomorrow,refund,Finance,normal,refund-1,train
+Could you help me get my money back for next week please,refund,Finance,normal,refund-1,train
+Could you help me get my money back for my upcoming trip urgently,refund,Finance,normal,refund-1,train
+Could you help me get my money back for a family holiday,refund,Finance,normal,refund-1,train
+Could you help me get my money back for a business trip please,refund,Finance,normal,refund-1,train
+Could you help me get my money back before departure urgently,refund,Finance,normal,refund-1,train
+I need to get my money back for tomorrow,refund,Finance,normal,refund-1,train
+I need to get my money back for next week please,refund,Finance,normal,refund-1,train
+I need to get my money back for my upcoming trip urgently,refund,Finance,normal,refund-1,train
+I need to get my money back for a family holiday,refund,Finance,normal,refund-1,train
+I need to get my money back for a business trip please,refund,Finance,normal,refund-1,train
+I need to get my money back before departure urgently,refund,Finance,normal,refund-1,train
+Please help me get my money back for tomorrow,refund,Finance,normal,refund-1,train
+Please help me get my money back for next week please,refund,Finance,normal,refund-1,train
+Please help me get my money back for my upcoming trip urgently,refund,Finance,normal,refund-1,train
+Please help me get my money back for a family holiday,refund,Finance,normal,refund-1,train
+Please help me get my money back for a business trip please,refund,Finance,normal,refund-1,train
+Please help me get my money back before departure urgently,refund,Finance,normal,refund-1,train
+I would like to get my money back for tomorrow,refund,Finance,normal,refund-1,train
+I would like to get my money back for next week please,refund,Finance,normal,refund-1,train
+I would like to get my money back for my upcoming trip urgently,refund,Finance,normal,refund-1,train
+I would like to get my money back for a family holiday,refund,Finance,normal,refund-1,train
+I would like to get my money back for a business trip please,refund,Finance,normal,refund-1,train
+I would like to get my money back before departure urgently,refund,Finance,normal,refund-1,train
+Can I get my money back for tomorrow,refund,Finance,normal,refund-1,train
+Can I get my money back for next week please,refund,Finance,normal,refund-1,train
+Can I get my money back for my upcoming trip urgently,refund,Finance,normal,refund-1,train
+Can I get my money back for a family holiday,refund,Finance,normal,refund-1,train
+Can I get my money back for a business trip please,refund,Finance,normal,refund-1,train
+Can I get my money back before departure urgently,refund,Finance,normal,refund-1,train
+Could you help me check reimbursement for tomorrow,refund,Finance,normal,refund-2,train
+Could you help me check reimbursement for next week please,refund,Finance,normal,refund-2,train
+Could you help me check reimbursement for my upcoming trip urgently,refund,Finance,normal,refund-2,train
+Could you help me check reimbursement for a family holiday,refund,Finance,normal,refund-2,train
+Could you help me check reimbursement for a business trip please,refund,Finance,normal,refund-2,train
+Could you help me check reimbursement before departure urgently,refund,Finance,normal,refund-2,train
+I need to check reimbursement for tomorrow,refund,Finance,normal,refund-2,train
+I need to check reimbursement for next week please,refund,Finance,normal,refund-2,train
+I need to check reimbursement for my upcoming trip urgently,refund,Finance,normal,refund-2,train
+I need to check reimbursement for a family holiday,refund,Finance,normal,refund-2,train
+I need to check reimbursement for a business trip please,refund,Finance,normal,refund-2,train
+I need to check reimbursement before departure urgently,refund,Finance,normal,refund-2,train
+Please help me check reimbursement for tomorrow,refund,Finance,normal,refund-2,train
+Please help me check reimbursement for next week please,refund,Finance,normal,refund-2,train
+Please help me check reimbursement for my upcoming trip urgently,refund,Finance,normal,refund-2,train
+Please help me check reimbursement for a family holiday,refund,Finance,normal,refund-2,train
+Please help me check reimbursement for a business trip please,refund,Finance,normal,refund-2,train
+Please help me check reimbursement before departure urgently,refund,Finance,normal,refund-2,train
+I would like to check reimbursement for tomorrow,refund,Finance,normal,refund-2,train
+I would like to check reimbursement for next week please,refund,Finance,normal,refund-2,train
+I would like to check reimbursement for my upcoming trip urgently,refund,Finance,normal,refund-2,train
+I would like to check reimbursement for a family holiday,refund,Finance,normal,refund-2,train
+I would like to check reimbursement for a business trip please,refund,Finance,normal,refund-2,train
+I would like to check reimbursement before departure urgently,refund,Finance,normal,refund-2,train
+Can I check reimbursement for tomorrow,refund,Finance,normal,refund-2,train
+Can I check reimbursement for next week please,refund,Finance,normal,refund-2,train
+Can I check reimbursement for my upcoming trip urgently,refund,Finance,normal,refund-2,train
+Can I check reimbursement for a family holiday,refund,Finance,normal,refund-2,train
+Can I check reimbursement for a business trip please,refund,Finance,normal,refund-2,train
+Can I check reimbursement before departure urgently,refund,Finance,normal,refund-2,train
+Could you help me return my payment for tomorrow,refund,Finance,normal,refund-3,validation
+Could you help me return my payment for next week please,refund,Finance,normal,refund-3,validation
+Could you help me return my payment for my upcoming trip urgently,refund,Finance,normal,refund-3,validation
+Could you help me return my payment for a family holiday,refund,Finance,normal,refund-3,validation
+Could you help me return my payment for a business trip please,refund,Finance,normal,refund-3,validation
+Could you help me return my payment before departure urgently,refund,Finance,normal,refund-3,validation
+I need to return my payment for tomorrow,refund,Finance,normal,refund-3,validation
+I need to return my payment for next week please,refund,Finance,normal,refund-3,validation
+I need to return my payment for my upcoming trip urgently,refund,Finance,normal,refund-3,validation
+I need to return my payment for a family holiday,refund,Finance,normal,refund-3,validation
+I need to return my payment for a business trip please,refund,Finance,normal,refund-3,validation
+I need to return my payment before departure urgently,refund,Finance,normal,refund-3,validation
+Please help me return my payment for tomorrow,refund,Finance,normal,refund-3,validation
+Please help me return my payment for next week please,refund,Finance,normal,refund-3,validation
+Please help me return my payment for my upcoming trip urgently,refund,Finance,normal,refund-3,validation
+Please help me return my payment for a family holiday,refund,Finance,normal,refund-3,validation
+Please help me return my payment for a business trip please,refund,Finance,normal,refund-3,validation
+Please help me return my payment before departure urgently,refund,Finance,normal,refund-3,validation
+I would like to return my payment for tomorrow,refund,Finance,normal,refund-3,validation
+I would like to return my payment for next week please,refund,Finance,normal,refund-3,validation
+I would like to return my payment for my upcoming trip urgently,refund,Finance,normal,refund-3,validation
+I would like to return my payment for a family holiday,refund,Finance,normal,refund-3,validation
+I would like to return my payment for a business trip please,refund,Finance,normal,refund-3,validation
+I would like to return my payment before departure urgently,refund,Finance,normal,refund-3,validation
+Can I return my payment for tomorrow,refund,Finance,normal,refund-3,validation
+Can I return my payment for next week please,refund,Finance,normal,refund-3,validation
+Can I return my payment for my upcoming trip urgently,refund,Finance,normal,refund-3,validation
+Can I return my payment for a family holiday,refund,Finance,normal,refund-3,validation
+Can I return my payment for a business trip please,refund,Finance,normal,refund-3,validation
+Can I return my payment before departure urgently,refund,Finance,normal,refund-3,validation
+Could you help me track my refund for tomorrow,refund,Finance,normal,refund-4,test
+Could you help me track my refund for next week please,refund,Finance,normal,refund-4,test
+Could you help me track my refund for my upcoming trip urgently,refund,Finance,normal,refund-4,test
+Could you help me track my refund for a family holiday,refund,Finance,normal,refund-4,test
+Could you help me track my refund for a business trip please,refund,Finance,normal,refund-4,test
+Could you help me track my refund before departure urgently,refund,Finance,normal,refund-4,test
+I need to track my refund for tomorrow,refund,Finance,normal,refund-4,test
+I need to track my refund for next week please,refund,Finance,normal,refund-4,test
+I need to track my refund for my upcoming trip urgently,refund,Finance,normal,refund-4,test
+I need to track my refund for a family holiday,refund,Finance,normal,refund-4,test
+I need to track my refund for a business trip please,refund,Finance,normal,refund-4,test
+I need to track my refund before departure urgently,refund,Finance,normal,refund-4,test
+Please help me track my refund for tomorrow,refund,Finance,normal,refund-4,test
+Please help me track my refund for next week please,refund,Finance,normal,refund-4,test
+Please help me track my refund for my upcoming trip urgently,refund,Finance,normal,refund-4,test
+Please help me track my refund for a family holiday,refund,Finance,normal,refund-4,test
+Please help me track my refund for a business trip please,refund,Finance,normal,refund-4,test
+Please help me track my refund before departure urgently,refund,Finance,normal,refund-4,test
+I would like to track my refund for tomorrow,refund,Finance,normal,refund-4,test
+I would like to track my refund for next week please,refund,Finance,normal,refund-4,test
+I would like to track my refund for my upcoming trip urgently,refund,Finance,normal,refund-4,test
+I would like to track my refund for a family holiday,refund,Finance,normal,refund-4,test
+I would like to track my refund for a business trip please,refund,Finance,normal,refund-4,test
+I would like to track my refund before departure urgently,refund,Finance,normal,refund-4,test
+Can I track my refund for tomorrow,refund,Finance,normal,refund-4,test
+Can I track my refund for next week please,refund,Finance,normal,refund-4,test
+Can I track my refund for my upcoming trip urgently,refund,Finance,normal,refund-4,test
+Can I track my refund for a family holiday,refund,Finance,normal,refund-4,test
+Can I track my refund for a business trip please,refund,Finance,normal,refund-4,test
+Can I track my refund before departure urgently,refund,Finance,normal,refund-4,test
+Could you help me locate my lost luggage for tomorrow,baggage,Baggage,normal,baggage-0,train
+Could you help me locate my lost luggage for next week please,baggage,Baggage,normal,baggage-0,train
+Could you help me locate my lost luggage for my upcoming trip urgently,baggage,Baggage,normal,baggage-0,train
+Could you help me locate my lost luggage for a family holiday,baggage,Baggage,normal,baggage-0,train
+Could you help me locate my lost luggage for a business trip please,baggage,Baggage,normal,baggage-0,train
+Could you help me locate my lost luggage before departure urgently,baggage,Baggage,normal,baggage-0,train
+I need to locate my lost luggage for tomorrow,baggage,Baggage,normal,baggage-0,train
+I need to locate my lost luggage for next week please,baggage,Baggage,normal,baggage-0,train
+I need to locate my lost luggage for my upcoming trip urgently,baggage,Baggage,normal,baggage-0,train
+I need to locate my lost luggage for a family holiday,baggage,Baggage,normal,baggage-0,train
+I need to locate my lost luggage for a business trip please,baggage,Baggage,normal,baggage-0,train
+I need to locate my lost luggage before departure urgently,baggage,Baggage,normal,baggage-0,train
+Please help me locate my lost luggage for tomorrow,baggage,Baggage,normal,baggage-0,train
+Please help me locate my lost luggage for next week please,baggage,Baggage,normal,baggage-0,train
+Please help me locate my lost luggage for my upcoming trip urgently,baggage,Baggage,normal,baggage-0,train
+Please help me locate my lost luggage for a family holiday,baggage,Baggage,normal,baggage-0,train
+Please help me locate my lost luggage for a business trip please,baggage,Baggage,normal,baggage-0,train
+Please help me locate my lost luggage before departure urgently,baggage,Baggage,normal,baggage-0,train
+I would like to locate my lost luggage for tomorrow,baggage,Baggage,normal,baggage-0,train
+I would like to locate my lost luggage for next week please,baggage,Baggage,normal,baggage-0,train
+I would like to locate my lost luggage for my upcoming trip urgently,baggage,Baggage,normal,baggage-0,train
+I would like to locate my lost luggage for a family holiday,baggage,Baggage,normal,baggage-0,train
+I would like to locate my lost luggage for a business trip please,baggage,Baggage,normal,baggage-0,train
+I would like to locate my lost luggage before departure urgently,baggage,Baggage,normal,baggage-0,train
+Can I locate my lost luggage for tomorrow,baggage,Baggage,normal,baggage-0,train
+Can I locate my lost luggage for next week please,baggage,Baggage,normal,baggage-0,train
+Can I locate my lost luggage for my upcoming trip urgently,baggage,Baggage,normal,baggage-0,train
+Can I locate my lost luggage for a family holiday,baggage,Baggage,normal,baggage-0,train
+Can I locate my lost luggage for a business trip please,baggage,Baggage,normal,baggage-0,train
+Can I locate my lost luggage before departure urgently,baggage,Baggage,normal,baggage-0,train
+Could you help me check baggage allowance for tomorrow,baggage,Baggage,normal,baggage-1,train
+Could you help me check baggage allowance for next week please,baggage,Baggage,normal,baggage-1,train
+Could you help me check baggage allowance for my upcoming trip urgently,baggage,Baggage,normal,baggage-1,train
+Could you help me check baggage allowance for a family holiday,baggage,Baggage,normal,baggage-1,train
+Could you help me check baggage allowance for a business trip please,baggage,Baggage,normal,baggage-1,train
+Could you help me check baggage allowance before departure urgently,baggage,Baggage,normal,baggage-1,train
+I need to check baggage allowance for tomorrow,baggage,Baggage,normal,baggage-1,train
+I need to check baggage allowance for next week please,baggage,Baggage,normal,baggage-1,train
+I need to check baggage allowance for my upcoming trip urgently,baggage,Baggage,normal,baggage-1,train
+I need to check baggage allowance for a family holiday,baggage,Baggage,normal,baggage-1,train
+I need to check baggage allowance for a business trip please,baggage,Baggage,normal,baggage-1,train
+I need to check baggage allowance before departure urgently,baggage,Baggage,normal,baggage-1,train
+Please help me check baggage allowance for tomorrow,baggage,Baggage,normal,baggage-1,train
+Please help me check baggage allowance for next week please,baggage,Baggage,normal,baggage-1,train
+Please help me check baggage allowance for my upcoming trip urgently,baggage,Baggage,normal,baggage-1,train
+Please help me check baggage allowance for a family holiday,baggage,Baggage,normal,baggage-1,train
+Please help me check baggage allowance for a business trip please,baggage,Baggage,normal,baggage-1,train
+Please help me check baggage allowance before departure urgently,baggage,Baggage,normal,baggage-1,train
+I would like to check baggage allowance for tomorrow,baggage,Baggage,normal,baggage-1,train
+I would like to check baggage allowance for next week please,baggage,Baggage,normal,baggage-1,train
+I would like to check baggage allowance for my upcoming trip urgently,baggage,Baggage,normal,baggage-1,train
+I would like to check baggage allowance for a family holiday,baggage,Baggage,normal,baggage-1,train
+I would like to check baggage allowance for a business trip please,baggage,Baggage,normal,baggage-1,train
+I would like to check baggage allowance before departure urgently,baggage,Baggage,normal,baggage-1,train
+Can I check baggage allowance for tomorrow,baggage,Baggage,normal,baggage-1,train
+Can I check baggage allowance for next week please,baggage,Baggage,normal,baggage-1,train
+Can I check baggage allowance for my upcoming trip urgently,baggage,Baggage,normal,baggage-1,train
+Can I check baggage allowance for a family holiday,baggage,Baggage,normal,baggage-1,train
+Can I check baggage allowance for a business trip please,baggage,Baggage,normal,baggage-1,train
+Can I check baggage allowance before departure urgently,baggage,Baggage,normal,baggage-1,train
+Could you help me report a missing suitcase for tomorrow,baggage,Baggage,normal,baggage-2,train
+Could you help me report a missing suitcase for next week please,baggage,Baggage,normal,baggage-2,train
+Could you help me report a missing suitcase for my upcoming trip urgently,baggage,Baggage,normal,baggage-2,train
+Could you help me report a missing suitcase for a family holiday,baggage,Baggage,normal,baggage-2,train
+Could you help me report a missing suitcase for a business trip please,baggage,Baggage,normal,baggage-2,train
+Could you help me report a missing suitcase before departure urgently,baggage,Baggage,normal,baggage-2,train
+I need to report a missing suitcase for tomorrow,baggage,Baggage,normal,baggage-2,train
+I need to report a missing suitcase for next week please,baggage,Baggage,normal,baggage-2,train
+I need to report a missing suitcase for my upcoming trip urgently,baggage,Baggage,normal,baggage-2,train
+I need to report a missing suitcase for a family holiday,baggage,Baggage,normal,baggage-2,train
+I need to report a missing suitcase for a business trip please,baggage,Baggage,normal,baggage-2,train
+I need to report a missing suitcase before departure urgently,baggage,Baggage,normal,baggage-2,train
+Please help me report a missing suitcase for tomorrow,baggage,Baggage,normal,baggage-2,train
+Please help me report a missing suitcase for next week please,baggage,Baggage,normal,baggage-2,train
+Please help me report a missing suitcase for my upcoming trip urgently,baggage,Baggage,normal,baggage-2,train
+Please help me report a missing suitcase for a family holiday,baggage,Baggage,normal,baggage-2,train
+Please help me report a missing suitcase for a business trip please,baggage,Baggage,normal,baggage-2,train
+Please help me report a missing suitcase before departure urgently,baggage,Baggage,normal,baggage-2,train
+I would like to report a missing suitcase for tomorrow,baggage,Baggage,normal,baggage-2,train
+I would like to report a missing suitcase for next week please,baggage,Baggage,normal,baggage-2,train
+I would like to report a missing suitcase for my upcoming trip urgently,baggage,Baggage,normal,baggage-2,train
+I would like to report a missing suitcase for a family holiday,baggage,Baggage,normal,baggage-2,train
+I would like to report a missing suitcase for a business trip please,baggage,Baggage,normal,baggage-2,train
+I would like to report a missing suitcase before departure urgently,baggage,Baggage,normal,baggage-2,train
+Can I report a missing suitcase for tomorrow,baggage,Baggage,normal,baggage-2,train
+Can I report a missing suitcase for next week please,baggage,Baggage,normal,baggage-2,train
+Can I report a missing suitcase for my upcoming trip urgently,baggage,Baggage,normal,baggage-2,train
+Can I report a missing suitcase for a family holiday,baggage,Baggage,normal,baggage-2,train
+Can I report a missing suitcase for a business trip please,baggage,Baggage,normal,baggage-2,train
+Can I report a missing suitcase before departure urgently,baggage,Baggage,normal,baggage-2,train
+Could you help me add checked bags for tomorrow,baggage,Baggage,normal,baggage-3,validation
+Could you help me add checked bags for next week please,baggage,Baggage,normal,baggage-3,validation
+Could you help me add checked bags for my upcoming trip urgently,baggage,Baggage,normal,baggage-3,validation
+Could you help me add checked bags for a family holiday,baggage,Baggage,normal,baggage-3,validation
+Could you help me add checked bags for a business trip please,baggage,Baggage,normal,baggage-3,validation
+Could you help me add checked bags before departure urgently,baggage,Baggage,normal,baggage-3,validation
+I need to add checked bags for tomorrow,baggage,Baggage,normal,baggage-3,validation
+I need to add checked bags for next week please,baggage,Baggage,normal,baggage-3,validation
+I need to add checked bags for my upcoming trip urgently,baggage,Baggage,normal,baggage-3,validation
+I need to add checked bags for a family holiday,baggage,Baggage,normal,baggage-3,validation
+I need to add checked bags for a business trip please,baggage,Baggage,normal,baggage-3,validation
+I need to add checked bags before departure urgently,baggage,Baggage,normal,baggage-3,validation
+Please help me add checked bags for tomorrow,baggage,Baggage,normal,baggage-3,validation
+Please help me add checked bags for next week please,baggage,Baggage,normal,baggage-3,validation
+Please help me add checked bags for my upcoming trip urgently,baggage,Baggage,normal,baggage-3,validation
+Please help me add checked bags for a family holiday,baggage,Baggage,normal,baggage-3,validation
+Please help me add checked bags for a business trip please,baggage,Baggage,normal,baggage-3,validation
+Please help me add checked bags before departure urgently,baggage,Baggage,normal,baggage-3,validation
+I would like to add checked bags for tomorrow,baggage,Baggage,normal,baggage-3,validation
+I would like to add checked bags for next week please,baggage,Baggage,normal,baggage-3,validation
+I would like to add checked bags for my upcoming trip urgently,baggage,Baggage,normal,baggage-3,validation
+I would like to add checked bags for a family holiday,baggage,Baggage,normal,baggage-3,validation
+I would like to add checked bags for a business trip please,baggage,Baggage,normal,baggage-3,validation
+I would like to add checked bags before departure urgently,baggage,Baggage,normal,baggage-3,validation
+Can I add checked bags for tomorrow,baggage,Baggage,normal,baggage-3,validation
+Can I add checked bags for next week please,baggage,Baggage,normal,baggage-3,validation
+Can I add checked bags for my upcoming trip urgently,baggage,Baggage,normal,baggage-3,validation
+Can I add checked bags for a family holiday,baggage,Baggage,normal,baggage-3,validation
+Can I add checked bags for a business trip please,baggage,Baggage,normal,baggage-3,validation
+Can I add checked bags before departure urgently,baggage,Baggage,normal,baggage-3,validation
+Could you help me ask about luggage fees for tomorrow,baggage,Baggage,normal,baggage-4,test
+Could you help me ask about luggage fees for next week please,baggage,Baggage,normal,baggage-4,test
+Could you help me ask about luggage fees for my upcoming trip urgently,baggage,Baggage,normal,baggage-4,test
+Could you help me ask about luggage fees for a family holiday,baggage,Baggage,normal,baggage-4,test
+Could you help me ask about luggage fees for a business trip please,baggage,Baggage,normal,baggage-4,test
+Could you help me ask about luggage fees before departure urgently,baggage,Baggage,normal,baggage-4,test
+I need to ask about luggage fees for tomorrow,baggage,Baggage,normal,baggage-4,test
+I need to ask about luggage fees for next week please,baggage,Baggage,normal,baggage-4,test
+I need to ask about luggage fees for my upcoming trip urgently,baggage,Baggage,normal,baggage-4,test
+I need to ask about luggage fees for a family holiday,baggage,Baggage,normal,baggage-4,test
+I need to ask about luggage fees for a business trip please,baggage,Baggage,normal,baggage-4,test
+I need to ask about luggage fees before departure urgently,baggage,Baggage,normal,baggage-4,test
+Please help me ask about luggage fees for tomorrow,baggage,Baggage,normal,baggage-4,test
+Please help me ask about luggage fees for next week please,baggage,Baggage,normal,baggage-4,test
+Please help me ask about luggage fees for my upcoming trip urgently,baggage,Baggage,normal,baggage-4,test
+Please help me ask about luggage fees for a family holiday,baggage,Baggage,normal,baggage-4,test
+Please help me ask about luggage fees for a business trip please,baggage,Baggage,normal,baggage-4,test
+Please help me ask about luggage fees before departure urgently,baggage,Baggage,normal,baggage-4,test
+I would like to ask about luggage fees for tomorrow,baggage,Baggage,normal,baggage-4,test
+I would like to ask about luggage fees for next week please,baggage,Baggage,normal,baggage-4,test
+I would like to ask about luggage fees for my upcoming trip urgently,baggage,Baggage,normal,baggage-4,test
+I would like to ask about luggage fees for a family holiday,baggage,Baggage,normal,baggage-4,test
+I would like to ask about luggage fees for a business trip please,baggage,Baggage,normal,baggage-4,test
+I would like to ask about luggage fees before departure urgently,baggage,Baggage,normal,baggage-4,test
+Can I ask about luggage fees for tomorrow,baggage,Baggage,normal,baggage-4,test
+Can I ask about luggage fees for next week please,baggage,Baggage,normal,baggage-4,test
+Can I ask about luggage fees for my upcoming trip urgently,baggage,Baggage,normal,baggage-4,test
+Can I ask about luggage fees for a family holiday,baggage,Baggage,normal,baggage-4,test
+Can I ask about luggage fees for a business trip please,baggage,Baggage,normal,baggage-4,test
+Can I ask about luggage fees before departure urgently,baggage,Baggage,normal,baggage-4,test
+Could you help me check visa requirements for tomorrow,documents,Documentation,normal,documents-0,train
+Could you help me check visa requirements for next week please,documents,Documentation,normal,documents-0,train
+Could you help me check visa requirements for my upcoming trip urgently,documents,Documentation,normal,documents-0,train
+Could you help me check visa requirements for a family holiday,documents,Documentation,normal,documents-0,train
+Could you help me check visa requirements for a business trip please,documents,Documentation,normal,documents-0,train
+Could you help me check visa requirements before departure urgently,documents,Documentation,normal,documents-0,train
+I need to check visa requirements for tomorrow,documents,Documentation,normal,documents-0,train
+I need to check visa requirements for next week please,documents,Documentation,normal,documents-0,train
+I need to check visa requirements for my upcoming trip urgently,documents,Documentation,normal,documents-0,train
+I need to check visa requirements for a family holiday,documents,Documentation,normal,documents-0,train
+I need to check visa requirements for a business trip please,documents,Documentation,normal,documents-0,train
+I need to check visa requirements before departure urgently,documents,Documentation,normal,documents-0,train
+Please help me check visa requirements for tomorrow,documents,Documentation,normal,documents-0,train
+Please help me check visa requirements for next week please,documents,Documentation,normal,documents-0,train
+Please help me check visa requirements for my upcoming trip urgently,documents,Documentation,normal,documents-0,train
+Please help me check visa requirements for a family holiday,documents,Documentation,normal,documents-0,train
+Please help me check visa requirements for a business trip please,documents,Documentation,normal,documents-0,train
+Please help me check visa requirements before departure urgently,documents,Documentation,normal,documents-0,train
+I would like to check visa requirements for tomorrow,documents,Documentation,normal,documents-0,train
+I would like to check visa requirements for next week please,documents,Documentation,normal,documents-0,train
+I would like to check visa requirements for my upcoming trip urgently,documents,Documentation,normal,documents-0,train
+I would like to check visa requirements for a family holiday,documents,Documentation,normal,documents-0,train
+I would like to check visa requirements for a business trip please,documents,Documentation,normal,documents-0,train
+I would like to check visa requirements before departure urgently,documents,Documentation,normal,documents-0,train
+Can I check visa requirements for tomorrow,documents,Documentation,normal,documents-0,train
+Can I check visa requirements for next week please,documents,Documentation,normal,documents-0,train
+Can I check visa requirements for my upcoming trip urgently,documents,Documentation,normal,documents-0,train
+Can I check visa requirements for a family holiday,documents,Documentation,normal,documents-0,train
+Can I check visa requirements for a business trip please,documents,Documentation,normal,documents-0,train
+Can I check visa requirements before departure urgently,documents,Documentation,normal,documents-0,train
+Could you help me verify passport validity for tomorrow,documents,Documentation,normal,documents-1,train
+Could you help me verify passport validity for next week please,documents,Documentation,normal,documents-1,train
+Could you help me verify passport validity for my upcoming trip urgently,documents,Documentation,normal,documents-1,train
+Could you help me verify passport validity for a family holiday,documents,Documentation,normal,documents-1,train
+Could you help me verify passport validity for a business trip please,documents,Documentation,normal,documents-1,train
+Could you help me verify passport validity before departure urgently,documents,Documentation,normal,documents-1,train
+I need to verify passport validity for tomorrow,documents,Documentation,normal,documents-1,train
+I need to verify passport validity for next week please,documents,Documentation,normal,documents-1,train
+I need to verify passport validity for my upcoming trip urgently,documents,Documentation,normal,documents-1,train
+I need to verify passport validity for a family holiday,documents,Documentation,normal,documents-1,train
+I need to verify passport validity for a business trip please,documents,Documentation,normal,documents-1,train
+I need to verify passport validity before departure urgently,documents,Documentation,normal,documents-1,train
+Please help me verify passport validity for tomorrow,documents,Documentation,normal,documents-1,train
+Please help me verify passport validity for next week please,documents,Documentation,normal,documents-1,train
+Please help me verify passport validity for my upcoming trip urgently,documents,Documentation,normal,documents-1,train
+Please help me verify passport validity for a family holiday,documents,Documentation,normal,documents-1,train
+Please help me verify passport validity for a business trip please,documents,Documentation,normal,documents-1,train
+Please help me verify passport validity before departure urgently,documents,Documentation,normal,documents-1,train
+I would like to verify passport validity for tomorrow,documents,Documentation,normal,documents-1,train
+I would like to verify passport validity for next week please,documents,Documentation,normal,documents-1,train
+I would like to verify passport validity for my upcoming trip urgently,documents,Documentation,normal,documents-1,train
+I would like to verify passport validity for a family holiday,documents,Documentation,normal,documents-1,train
+I would like to verify passport validity for a business trip please,documents,Documentation,normal,documents-1,train
+I would like to verify passport validity before departure urgently,documents,Documentation,normal,documents-1,train
+Can I verify passport validity for tomorrow,documents,Documentation,normal,documents-1,train
+Can I verify passport validity for next week please,documents,Documentation,normal,documents-1,train
+Can I verify passport validity for my upcoming trip urgently,documents,Documentation,normal,documents-1,train
+Can I verify passport validity for a family holiday,documents,Documentation,normal,documents-1,train
+Can I verify passport validity for a business trip please,documents,Documentation,normal,documents-1,train
+Can I verify passport validity before departure urgently,documents,Documentation,normal,documents-1,train
+Could you help me ask about entry documents for tomorrow,documents,Documentation,normal,documents-2,train
+Could you help me ask about entry documents for next week please,documents,Documentation,normal,documents-2,train
+Could you help me ask about entry documents for my upcoming trip urgently,documents,Documentation,normal,documents-2,train
+Could you help me ask about entry documents for a family holiday,documents,Documentation,normal,documents-2,train
+Could you help me ask about entry documents for a business trip please,documents,Documentation,normal,documents-2,train
+Could you help me ask about entry documents before departure urgently,documents,Documentation,normal,documents-2,train
+I need to ask about entry documents for tomorrow,documents,Documentation,normal,documents-2,train
+I need to ask about entry documents for next week please,documents,Documentation,normal,documents-2,train
+I need to ask about entry documents for my upcoming trip urgently,documents,Documentation,normal,documents-2,train
+I need to ask about entry documents for a family holiday,documents,Documentation,normal,documents-2,train
+I need to ask about entry documents for a business trip please,documents,Documentation,normal,documents-2,train
+I need to ask about entry documents before departure urgently,documents,Documentation,normal,documents-2,train
+Please help me ask about entry documents for tomorrow,documents,Documentation,normal,documents-2,train
+Please help me ask about entry documents for next week please,documents,Documentation,normal,documents-2,train
+Please help me ask about entry documents for my upcoming trip urgently,documents,Documentation,normal,documents-2,train
+Please help me ask about entry documents for a family holiday,documents,Documentation,normal,documents-2,train
+Please help me ask about entry documents for a business trip please,documents,Documentation,normal,documents-2,train
+Please help me ask about entry documents before departure urgently,documents,Documentation,normal,documents-2,train
+I would like to ask about entry documents for tomorrow,documents,Documentation,normal,documents-2,train
+I would like to ask about entry documents for next week please,documents,Documentation,normal,documents-2,train
+I would like to ask about entry documents for my upcoming trip urgently,documents,Documentation,normal,documents-2,train
+I would like to ask about entry documents for a family holiday,documents,Documentation,normal,documents-2,train
+I would like to ask about entry documents for a business trip please,documents,Documentation,normal,documents-2,train
+I would like to ask about entry documents before departure urgently,documents,Documentation,normal,documents-2,train
+Can I ask about entry documents for tomorrow,documents,Documentation,normal,documents-2,train
+Can I ask about entry documents for next week please,documents,Documentation,normal,documents-2,train
+Can I ask about entry documents for my upcoming trip urgently,documents,Documentation,normal,documents-2,train
+Can I ask about entry documents for a family holiday,documents,Documentation,normal,documents-2,train
+Can I ask about entry documents for a business trip please,documents,Documentation,normal,documents-2,train
+Can I ask about entry documents before departure urgently,documents,Documentation,normal,documents-2,train
+Could you help me need travel paperwork for tomorrow,documents,Documentation,normal,documents-3,validation
+Could you help me need travel paperwork for next week please,documents,Documentation,normal,documents-3,validation
+Could you help me need travel paperwork for my upcoming trip urgently,documents,Documentation,normal,documents-3,validation
+Could you help me need travel paperwork for a family holiday,documents,Documentation,normal,documents-3,validation
+Could you help me need travel paperwork for a business trip please,documents,Documentation,normal,documents-3,validation
+Could you help me need travel paperwork before departure urgently,documents,Documentation,normal,documents-3,validation
+I need to need travel paperwork for tomorrow,documents,Documentation,normal,documents-3,validation
+I need to need travel paperwork for next week please,documents,Documentation,normal,documents-3,validation
+I need to need travel paperwork for my upcoming trip urgently,documents,Documentation,normal,documents-3,validation
+I need to need travel paperwork for a family holiday,documents,Documentation,normal,documents-3,validation
+I need to need travel paperwork for a business trip please,documents,Documentation,normal,documents-3,validation
+I need to need travel paperwork before departure urgently,documents,Documentation,normal,documents-3,validation
+Please help me need travel paperwork for tomorrow,documents,Documentation,normal,documents-3,validation
+Please help me need travel paperwork for next week please,documents,Documentation,normal,documents-3,validation
+Please help me need travel paperwork for my upcoming trip urgently,documents,Documentation,normal,documents-3,validation
+Please help me need travel paperwork for a family holiday,documents,Documentation,normal,documents-3,validation
+Please help me need travel paperwork for a business trip please,documents,Documentation,normal,documents-3,validation
+Please help me need travel paperwork before departure urgently,documents,Documentation,normal,documents-3,validation
+I would like to need travel paperwork for tomorrow,documents,Documentation,normal,documents-3,validation
+I would like to need travel paperwork for next week please,documents,Documentation,normal,documents-3,validation
+I would like to need travel paperwork for my upcoming trip urgently,documents,Documentation,normal,documents-3,validation
+I would like to need travel paperwork for a family holiday,documents,Documentation,normal,documents-3,validation
+I would like to need travel paperwork for a business trip please,documents,Documentation,normal,documents-3,validation
+I would like to need travel paperwork before departure urgently,documents,Documentation,normal,documents-3,validation
+Can I need travel paperwork for tomorrow,documents,Documentation,normal,documents-3,validation
+Can I need travel paperwork for next week please,documents,Documentation,normal,documents-3,validation
+Can I need travel paperwork for my upcoming trip urgently,documents,Documentation,normal,documents-3,validation
+Can I need travel paperwork for a family holiday,documents,Documentation,normal,documents-3,validation
+Can I need travel paperwork for a business trip please,documents,Documentation,normal,documents-3,validation
+Can I need travel paperwork before departure urgently,documents,Documentation,normal,documents-3,validation
+Could you help me check transit visa for tomorrow,documents,Documentation,normal,documents-4,test
+Could you help me check transit visa for next week please,documents,Documentation,normal,documents-4,test
+Could you help me check transit visa for my upcoming trip urgently,documents,Documentation,normal,documents-4,test
+Could you help me check transit visa for a family holiday,documents,Documentation,normal,documents-4,test
+Could you help me check transit visa for a business trip please,documents,Documentation,normal,documents-4,test
+Could you help me check transit visa before departure urgently,documents,Documentation,normal,documents-4,test
+I need to check transit visa for tomorrow,documents,Documentation,normal,documents-4,test
+I need to check transit visa for next week please,documents,Documentation,normal,documents-4,test
+I need to check transit visa for my upcoming trip urgently,documents,Documentation,normal,documents-4,test
+I need to check transit visa for a family holiday,documents,Documentation,normal,documents-4,test
+I need to check transit visa for a business trip please,documents,Documentation,normal,documents-4,test
+I need to check transit visa before departure urgently,documents,Documentation,normal,documents-4,test
+Please help me check transit visa for tomorrow,documents,Documentation,normal,documents-4,test
+Please help me check transit visa for next week please,documents,Documentation,normal,documents-4,test
+Please help me check transit visa for my upcoming trip urgently,documents,Documentation,normal,documents-4,test
+Please help me check transit visa for a family holiday,documents,Documentation,normal,documents-4,test
+Please help me check transit visa for a business trip please,documents,Documentation,normal,documents-4,test
+Please help me check transit visa before departure urgently,documents,Documentation,normal,documents-4,test
+I would like to check transit visa for tomorrow,documents,Documentation,normal,documents-4,test
+I would like to check transit visa for next week please,documents,Documentation,normal,documents-4,test
+I would like to check transit visa for my upcoming trip urgently,documents,Documentation,normal,documents-4,test
+I would like to check transit visa for a family holiday,documents,Documentation,normal,documents-4,test
+I would like to check transit visa for a business trip please,documents,Documentation,normal,documents-4,test
+I would like to check transit visa before departure urgently,documents,Documentation,normal,documents-4,test
+Can I check transit visa for tomorrow,documents,Documentation,normal,documents-4,test
+Can I check transit visa for next week please,documents,Documentation,normal,documents-4,test
+Can I check transit visa for my upcoming trip urgently,documents,Documentation,normal,documents-4,test
+Can I check transit visa for a family holiday,documents,Documentation,normal,documents-4,test
+Can I check transit visa for a business trip please,documents,Documentation,normal,documents-4,test
+Can I check transit visa before departure urgently,documents,Documentation,normal,documents-4,test
+Could you help me flight was delayed for tomorrow,disruption,Disruptions,high,disruption-0,train
+Could you help me flight was delayed for next week please,disruption,Disruptions,high,disruption-0,train
+Could you help me flight was delayed for my upcoming trip urgently,disruption,Disruptions,high,disruption-0,train
+Could you help me flight was delayed for a family holiday,disruption,Disruptions,high,disruption-0,train
+Could you help me flight was delayed for a business trip please,disruption,Disruptions,high,disruption-0,train
+Could you help me flight was delayed before departure urgently,disruption,Disruptions,high,disruption-0,train
+I need to flight was delayed for tomorrow,disruption,Disruptions,high,disruption-0,train
+I need to flight was delayed for next week please,disruption,Disruptions,high,disruption-0,train
+I need to flight was delayed for my upcoming trip urgently,disruption,Disruptions,high,disruption-0,train
+I need to flight was delayed for a family holiday,disruption,Disruptions,high,disruption-0,train
+I need to flight was delayed for a business trip please,disruption,Disruptions,high,disruption-0,train
+I need to flight was delayed before departure urgently,disruption,Disruptions,high,disruption-0,train
+Please help me flight was delayed for tomorrow,disruption,Disruptions,high,disruption-0,train
+Please help me flight was delayed for next week please,disruption,Disruptions,high,disruption-0,train
+Please help me flight was delayed for my upcoming trip urgently,disruption,Disruptions,high,disruption-0,train
+Please help me flight was delayed for a family holiday,disruption,Disruptions,high,disruption-0,train
+Please help me flight was delayed for a business trip please,disruption,Disruptions,high,disruption-0,train
+Please help me flight was delayed before departure urgently,disruption,Disruptions,high,disruption-0,train
+I would like to flight was delayed for tomorrow,disruption,Disruptions,high,disruption-0,train
+I would like to flight was delayed for next week please,disruption,Disruptions,high,disruption-0,train
+I would like to flight was delayed for my upcoming trip urgently,disruption,Disruptions,high,disruption-0,train
+I would like to flight was delayed for a family holiday,disruption,Disruptions,high,disruption-0,train
+I would like to flight was delayed for a business trip please,disruption,Disruptions,high,disruption-0,train
+I would like to flight was delayed before departure urgently,disruption,Disruptions,high,disruption-0,train
+Can I flight was delayed for tomorrow,disruption,Disruptions,high,disruption-0,train
+Can I flight was delayed for next week please,disruption,Disruptions,high,disruption-0,train
+Can I flight was delayed for my upcoming trip urgently,disruption,Disruptions,high,disruption-0,train
+Can I flight was delayed for a family holiday,disruption,Disruptions,high,disruption-0,train
+Can I flight was delayed for a business trip please,disruption,Disruptions,high,disruption-0,train
+Can I flight was delayed before departure urgently,disruption,Disruptions,high,disruption-0,train
+Could you help me missed my connection for tomorrow,disruption,Disruptions,high,disruption-1,train
+Could you help me missed my connection for next week please,disruption,Disruptions,high,disruption-1,train
+Could you help me missed my connection for my upcoming trip urgently,disruption,Disruptions,high,disruption-1,train
+Could you help me missed my connection for a family holiday,disruption,Disruptions,high,disruption-1,train
+Could you help me missed my connection for a business trip please,disruption,Disruptions,high,disruption-1,train
+Could you help me missed my connection before departure urgently,disruption,Disruptions,high,disruption-1,train
+I need to missed my connection for tomorrow,disruption,Disruptions,high,disruption-1,train
+I need to missed my connection for next week please,disruption,Disruptions,high,disruption-1,train
+I need to missed my connection for my upcoming trip urgently,disruption,Disruptions,high,disruption-1,train
+I need to missed my connection for a family holiday,disruption,Disruptions,high,disruption-1,train
+I need to missed my connection for a business trip please,disruption,Disruptions,high,disruption-1,train
+I need to missed my connection before departure urgently,disruption,Disruptions,high,disruption-1,train
+Please help me missed my connection for tomorrow,disruption,Disruptions,high,disruption-1,train
+Please help me missed my connection for next week please,disruption,Disruptions,high,disruption-1,train
+Please help me missed my connection for my upcoming trip urgently,disruption,Disruptions,high,disruption-1,train
+Please help me missed my connection for a family holiday,disruption,Disruptions,high,disruption-1,train
+Please help me missed my connection for a business trip please,disruption,Disruptions,high,disruption-1,train
+Please help me missed my connection before departure urgently,disruption,Disruptions,high,disruption-1,train
+I would like to missed my connection for tomorrow,disruption,Disruptions,high,disruption-1,train
+I would like to missed my connection for next week please,disruption,Disruptions,high,disruption-1,train
+I would like to missed my connection for my upcoming trip urgently,disruption,Disruptions,high,disruption-1,train
+I would like to missed my connection for a family holiday,disruption,Disruptions,high,disruption-1,train
+I would like to missed my connection for a business trip please,disruption,Disruptions,high,disruption-1,train
+I would like to missed my connection before departure urgently,disruption,Disruptions,high,disruption-1,train
+Can I missed my connection for tomorrow,disruption,Disruptions,high,disruption-1,train
+Can I missed my connection for next week please,disruption,Disruptions,high,disruption-1,train
+Can I missed my connection for my upcoming trip urgently,disruption,Disruptions,high,disruption-1,train
+Can I missed my connection for a family holiday,disruption,Disruptions,high,disruption-1,train
+Can I missed my connection for a business trip please,disruption,Disruptions,high,disruption-1,train
+Can I missed my connection before departure urgently,disruption,Disruptions,high,disruption-1,train
+Could you help me flight was diverted for tomorrow,disruption,Disruptions,high,disruption-2,train
+Could you help me flight was diverted for next week please,disruption,Disruptions,high,disruption-2,train
+Could you help me flight was diverted for my upcoming trip urgently,disruption,Disruptions,high,disruption-2,train
+Could you help me flight was diverted for a family holiday,disruption,Disruptions,high,disruption-2,train
+Could you help me flight was diverted for a business trip please,disruption,Disruptions,high,disruption-2,train
+Could you help me flight was diverted before departure urgently,disruption,Disruptions,high,disruption-2,train
+I need to flight was diverted for tomorrow,disruption,Disruptions,high,disruption-2,train
+I need to flight was diverted for next week please,disruption,Disruptions,high,disruption-2,train
+I need to flight was diverted for my upcoming trip urgently,disruption,Disruptions,high,disruption-2,train
+I need to flight was diverted for a family holiday,disruption,Disruptions,high,disruption-2,train
+I need to flight was diverted for a business trip please,disruption,Disruptions,high,disruption-2,train
+I need to flight was diverted before departure urgently,disruption,Disruptions,high,disruption-2,train
+Please help me flight was diverted for tomorrow,disruption,Disruptions,high,disruption-2,train
+Please help me flight was diverted for next week please,disruption,Disruptions,high,disruption-2,train
+Please help me flight was diverted for my upcoming trip urgently,disruption,Disruptions,high,disruption-2,train
+Please help me flight was diverted for a family holiday,disruption,Disruptions,high,disruption-2,train
+Please help me flight was diverted for a business trip please,disruption,Disruptions,high,disruption-2,train
+Please help me flight was diverted before departure urgently,disruption,Disruptions,high,disruption-2,train
+I would like to flight was diverted for tomorrow,disruption,Disruptions,high,disruption-2,train
+I would like to flight was diverted for next week please,disruption,Disruptions,high,disruption-2,train
+I would like to flight was diverted for my upcoming trip urgently,disruption,Disruptions,high,disruption-2,train
+I would like to flight was diverted for a family holiday,disruption,Disruptions,high,disruption-2,train
+I would like to flight was diverted for a business trip please,disruption,Disruptions,high,disruption-2,train
+I would like to flight was diverted before departure urgently,disruption,Disruptions,high,disruption-2,train
+Can I flight was diverted for tomorrow,disruption,Disruptions,high,disruption-2,train
+Can I flight was diverted for next week please,disruption,Disruptions,high,disruption-2,train
+Can I flight was diverted for my upcoming trip urgently,disruption,Disruptions,high,disruption-2,train
+Can I flight was diverted for a family holiday,disruption,Disruptions,high,disruption-2,train
+Can I flight was diverted for a business trip please,disruption,Disruptions,high,disruption-2,train
+Can I flight was diverted before departure urgently,disruption,Disruptions,high,disruption-2,train
+Could you help me airline cancelled departure for tomorrow,disruption,Disruptions,high,disruption-3,validation
+Could you help me airline cancelled departure for next week please,disruption,Disruptions,high,disruption-3,validation
+Could you help me airline cancelled departure for my upcoming trip urgently,disruption,Disruptions,high,disruption-3,validation
+Could you help me airline cancelled departure for a family holiday,disruption,Disruptions,high,disruption-3,validation
+Could you help me airline cancelled departure for a business trip please,disruption,Disruptions,high,disruption-3,validation
+Could you help me airline cancelled departure before departure urgently,disruption,Disruptions,high,disruption-3,validation
+I need to airline cancelled departure for tomorrow,disruption,Disruptions,high,disruption-3,validation
+I need to airline cancelled departure for next week please,disruption,Disruptions,high,disruption-3,validation
+I need to airline cancelled departure for my upcoming trip urgently,disruption,Disruptions,high,disruption-3,validation
+I need to airline cancelled departure for a family holiday,disruption,Disruptions,high,disruption-3,validation
+I need to airline cancelled departure for a business trip please,disruption,Disruptions,high,disruption-3,validation
+I need to airline cancelled departure before departure urgently,disruption,Disruptions,high,disruption-3,validation
+Please help me airline cancelled departure for tomorrow,disruption,Disruptions,high,disruption-3,validation
+Please help me airline cancelled departure for next week please,disruption,Disruptions,high,disruption-3,validation
+Please help me airline cancelled departure for my upcoming trip urgently,disruption,Disruptions,high,disruption-3,validation
+Please help me airline cancelled departure for a family holiday,disruption,Disruptions,high,disruption-3,validation
+Please help me airline cancelled departure for a business trip please,disruption,Disruptions,high,disruption-3,validation
+Please help me airline cancelled departure before departure urgently,disruption,Disruptions,high,disruption-3,validation
+I would like to airline cancelled departure for tomorrow,disruption,Disruptions,high,disruption-3,validation
+I would like to airline cancelled departure for next week please,disruption,Disruptions,high,disruption-3,validation
+I would like to airline cancelled departure for my upcoming trip urgently,disruption,Disruptions,high,disruption-3,validation
+I would like to airline cancelled departure for a family holiday,disruption,Disruptions,high,disruption-3,validation
+I would like to airline cancelled departure for a business trip please,disruption,Disruptions,high,disruption-3,validation
+I would like to airline cancelled departure before departure urgently,disruption,Disruptions,high,disruption-3,validation
+Can I airline cancelled departure for tomorrow,disruption,Disruptions,high,disruption-3,validation
+Can I airline cancelled departure for next week please,disruption,Disruptions,high,disruption-3,validation
+Can I airline cancelled departure for my upcoming trip urgently,disruption,Disruptions,high,disruption-3,validation
+Can I airline cancelled departure for a family holiday,disruption,Disruptions,high,disruption-3,validation
+Can I airline cancelled departure for a business trip please,disruption,Disruptions,high,disruption-3,validation
+Can I airline cancelled departure before departure urgently,disruption,Disruptions,high,disruption-3,validation
+Could you help me stranded after a delay for tomorrow,disruption,Disruptions,high,disruption-4,test
+Could you help me stranded after a delay for next week please,disruption,Disruptions,high,disruption-4,test
+Could you help me stranded after a delay for my upcoming trip urgently,disruption,Disruptions,high,disruption-4,test
+Could you help me stranded after a delay for a family holiday,disruption,Disruptions,high,disruption-4,test
+Could you help me stranded after a delay for a business trip please,disruption,Disruptions,high,disruption-4,test
+Could you help me stranded after a delay before departure urgently,disruption,Disruptions,high,disruption-4,test
+I need to stranded after a delay for tomorrow,disruption,Disruptions,high,disruption-4,test
+I need to stranded after a delay for next week please,disruption,Disruptions,high,disruption-4,test
+I need to stranded after a delay for my upcoming trip urgently,disruption,Disruptions,high,disruption-4,test
+I need to stranded after a delay for a family holiday,disruption,Disruptions,high,disruption-4,test
+I need to stranded after a delay for a business trip please,disruption,Disruptions,high,disruption-4,test
+I need to stranded after a delay before departure urgently,disruption,Disruptions,high,disruption-4,test
+Please help me stranded after a delay for tomorrow,disruption,Disruptions,high,disruption-4,test
+Please help me stranded after a delay for next week please,disruption,Disruptions,high,disruption-4,test
+Please help me stranded after a delay for my upcoming trip urgently,disruption,Disruptions,high,disruption-4,test
+Please help me stranded after a delay for a family holiday,disruption,Disruptions,high,disruption-4,test
+Please help me stranded after a delay for a business trip please,disruption,Disruptions,high,disruption-4,test
+Please help me stranded after a delay before departure urgently,disruption,Disruptions,high,disruption-4,test
+I would like to stranded after a delay for tomorrow,disruption,Disruptions,high,disruption-4,test
+I would like to stranded after a delay for next week please,disruption,Disruptions,high,disruption-4,test
+I would like to stranded after a delay for my upcoming trip urgently,disruption,Disruptions,high,disruption-4,test
+I would like to stranded after a delay for a family holiday,disruption,Disruptions,high,disruption-4,test
+I would like to stranded after a delay for a business trip please,disruption,Disruptions,high,disruption-4,test
+I would like to stranded after a delay before departure urgently,disruption,Disruptions,high,disruption-4,test
+Can I stranded after a delay for tomorrow,disruption,Disruptions,high,disruption-4,test
+Can I stranded after a delay for next week please,disruption,Disruptions,high,disruption-4,test
+Can I stranded after a delay for my upcoming trip urgently,disruption,Disruptions,high,disruption-4,test
+Can I stranded after a delay for a family holiday,disruption,Disruptions,high,disruption-4,test
+Can I stranded after a delay for a business trip please,disruption,Disruptions,high,disruption-4,test
+Can I stranded after a delay before departure urgently,disruption,Disruptions,high,disruption-4,test
+Could you help me check office hours for tomorrow,general,General,normal,general-0,train
+Could you help me check office hours for next week please,general,General,normal,general-0,train
+Could you help me check office hours for my upcoming trip urgently,general,General,normal,general-0,train
+Could you help me check office hours for a family holiday,general,General,normal,general-0,train
+Could you help me check office hours for a business trip please,general,General,normal,general-0,train
+Could you help me check office hours before departure urgently,general,General,normal,general-0,train
+I need to check office hours for tomorrow,general,General,normal,general-0,train
+I need to check office hours for next week please,general,General,normal,general-0,train
+I need to check office hours for my upcoming trip urgently,general,General,normal,general-0,train
+I need to check office hours for a family holiday,general,General,normal,general-0,train
+I need to check office hours for a business trip please,general,General,normal,general-0,train
+I need to check office hours before departure urgently,general,General,normal,general-0,train
+Please help me check office hours for tomorrow,general,General,normal,general-0,train
+Please help me check office hours for next week please,general,General,normal,general-0,train
+Please help me check office hours for my upcoming trip urgently,general,General,normal,general-0,train
+Please help me check office hours for a family holiday,general,General,normal,general-0,train
+Please help me check office hours for a business trip please,general,General,normal,general-0,train
+Please help me check office hours before departure urgently,general,General,normal,general-0,train
+I would like to check office hours for tomorrow,general,General,normal,general-0,train
+I would like to check office hours for next week please,general,General,normal,general-0,train
+I would like to check office hours for my upcoming trip urgently,general,General,normal,general-0,train
+I would like to check office hours for a family holiday,general,General,normal,general-0,train
+I would like to check office hours for a business trip please,general,General,normal,general-0,train
+I would like to check office hours before departure urgently,general,General,normal,general-0,train
+Can I check office hours for tomorrow,general,General,normal,general-0,train
+Can I check office hours for next week please,general,General,normal,general-0,train
+Can I check office hours for my upcoming trip urgently,general,General,normal,general-0,train
+Can I check office hours for a family holiday,general,General,normal,general-0,train
+Can I check office hours for a business trip please,general,General,normal,general-0,train
+Can I check office hours before departure urgently,general,General,normal,general-0,train
+Could you help me find your contact number for tomorrow,general,General,normal,general-1,train
+Could you help me find your contact number for next week please,general,General,normal,general-1,train
+Could you help me find your contact number for my upcoming trip urgently,general,General,normal,general-1,train
+Could you help me find your contact number for a family holiday,general,General,normal,general-1,train
+Could you help me find your contact number for a business trip please,general,General,normal,general-1,train
+Could you help me find your contact number before departure urgently,general,General,normal,general-1,train
+I need to find your contact number for tomorrow,general,General,normal,general-1,train
+I need to find your contact number for next week please,general,General,normal,general-1,train
+I need to find your contact number for my upcoming trip urgently,general,General,normal,general-1,train
+I need to find your contact number for a family holiday,general,General,normal,general-1,train
+I need to find your contact number for a business trip please,general,General,normal,general-1,train
+I need to find your contact number before departure urgently,general,General,normal,general-1,train
+Please help me find your contact number for tomorrow,general,General,normal,general-1,train
+Please help me find your contact number for next week please,general,General,normal,general-1,train
+Please help me find your contact number for my upcoming trip urgently,general,General,normal,general-1,train
+Please help me find your contact number for a family holiday,general,General,normal,general-1,train
+Please help me find your contact number for a business trip please,general,General,normal,general-1,train
+Please help me find your contact number before departure urgently,general,General,normal,general-1,train
+I would like to find your contact number for tomorrow,general,General,normal,general-1,train
+I would like to find your contact number for next week please,general,General,normal,general-1,train
+I would like to find your contact number for my upcoming trip urgently,general,General,normal,general-1,train
+I would like to find your contact number for a family holiday,general,General,normal,general-1,train
+I would like to find your contact number for a business trip please,general,General,normal,general-1,train
+I would like to find your contact number before departure urgently,general,General,normal,general-1,train
+Can I find your contact number for tomorrow,general,General,normal,general-1,train
+Can I find your contact number for next week please,general,General,normal,general-1,train
+Can I find your contact number for my upcoming trip urgently,general,General,normal,general-1,train
+Can I find your contact number for a family holiday,general,General,normal,general-1,train
+Can I find your contact number for a business trip please,general,General,normal,general-1,train
+Can I find your contact number before departure urgently,general,General,normal,general-1,train
+Could you help me ask about agency services for tomorrow,general,General,normal,general-2,train
+Could you help me ask about agency services for next week please,general,General,normal,general-2,train
+Could you help me ask about agency services for my upcoming trip urgently,general,General,normal,general-2,train
+Could you help me ask about agency services for a family holiday,general,General,normal,general-2,train
+Could you help me ask about agency services for a business trip please,general,General,normal,general-2,train
+Could you help me ask about agency services before departure urgently,general,General,normal,general-2,train
+I need to ask about agency services for tomorrow,general,General,normal,general-2,train
+I need to ask about agency services for next week please,general,General,normal,general-2,train
+I need to ask about agency services for my upcoming trip urgently,general,General,normal,general-2,train
+I need to ask about agency services for a family holiday,general,General,normal,general-2,train
+I need to ask about agency services for a business trip please,general,General,normal,general-2,train
+I need to ask about agency services before departure urgently,general,General,normal,general-2,train
+Please help me ask about agency services for tomorrow,general,General,normal,general-2,train
+Please help me ask about agency services for next week please,general,General,normal,general-2,train
+Please help me ask about agency services for my upcoming trip urgently,general,General,normal,general-2,train
+Please help me ask about agency services for a family holiday,general,General,normal,general-2,train
+Please help me ask about agency services for a business trip please,general,General,normal,general-2,train
+Please help me ask about agency services before departure urgently,general,General,normal,general-2,train
+I would like to ask about agency services for tomorrow,general,General,normal,general-2,train
+I would like to ask about agency services for next week please,general,General,normal,general-2,train
+I would like to ask about agency services for my upcoming trip urgently,general,General,normal,general-2,train
+I would like to ask about agency services for a family holiday,general,General,normal,general-2,train
+I would like to ask about agency services for a business trip please,general,General,normal,general-2,train
+I would like to ask about agency services before departure urgently,general,General,normal,general-2,train
+Can I ask about agency services for tomorrow,general,General,normal,general-2,train
+Can I ask about agency services for next week please,general,General,normal,general-2,train
+Can I ask about agency services for my upcoming trip urgently,general,General,normal,general-2,train
+Can I ask about agency services for a family holiday,general,General,normal,general-2,train
+Can I ask about agency services for a business trip please,general,General,normal,general-2,train
+Can I ask about agency services before departure urgently,general,General,normal,general-2,train
+Could you help me find your branch for tomorrow,general,General,normal,general-3,validation
+Could you help me find your branch for next week please,general,General,normal,general-3,validation
+Could you help me find your branch for my upcoming trip urgently,general,General,normal,general-3,validation
+Could you help me find your branch for a family holiday,general,General,normal,general-3,validation
+Could you help me find your branch for a business trip please,general,General,normal,general-3,validation
+Could you help me find your branch before departure urgently,general,General,normal,general-3,validation
+I need to find your branch for tomorrow,general,General,normal,general-3,validation
+I need to find your branch for next week please,general,General,normal,general-3,validation
+I need to find your branch for my upcoming trip urgently,general,General,normal,general-3,validation
+I need to find your branch for a family holiday,general,General,normal,general-3,validation
+I need to find your branch for a business trip please,general,General,normal,general-3,validation
+I need to find your branch before departure urgently,general,General,normal,general-3,validation
+Please help me find your branch for tomorrow,general,General,normal,general-3,validation
+Please help me find your branch for next week please,general,General,normal,general-3,validation
+Please help me find your branch for my upcoming trip urgently,general,General,normal,general-3,validation
+Please help me find your branch for a family holiday,general,General,normal,general-3,validation
+Please help me find your branch for a business trip please,general,General,normal,general-3,validation
+Please help me find your branch before departure urgently,general,General,normal,general-3,validation
+I would like to find your branch for tomorrow,general,General,normal,general-3,validation
+I would like to find your branch for next week please,general,General,normal,general-3,validation
+I would like to find your branch for my upcoming trip urgently,general,General,normal,general-3,validation
+I would like to find your branch for a family holiday,general,General,normal,general-3,validation
+I would like to find your branch for a business trip please,general,General,normal,general-3,validation
+I would like to find your branch before departure urgently,general,General,normal,general-3,validation
+Can I find your branch for tomorrow,general,General,normal,general-3,validation
+Can I find your branch for next week please,general,General,normal,general-3,validation
+Can I find your branch for my upcoming trip urgently,general,General,normal,general-3,validation
+Can I find your branch for a family holiday,general,General,normal,general-3,validation
+Can I find your branch for a business trip please,general,General,normal,general-3,validation
+Can I find your branch before departure urgently,general,General,normal,general-3,validation
+Could you help me check support opening hours for tomorrow,general,General,normal,general-4,test
+Could you help me check support opening hours for next week please,general,General,normal,general-4,test
+Could you help me check support opening hours for my upcoming trip urgently,general,General,normal,general-4,test
+Could you help me check support opening hours for a family holiday,general,General,normal,general-4,test
+Could you help me check support opening hours for a business trip please,general,General,normal,general-4,test
+Could you help me check support opening hours before departure urgently,general,General,normal,general-4,test
+I need to check support opening hours for tomorrow,general,General,normal,general-4,test
+I need to check support opening hours for next week please,general,General,normal,general-4,test
+I need to check support opening hours for my upcoming trip urgently,general,General,normal,general-4,test
+I need to check support opening hours for a family holiday,general,General,normal,general-4,test
+I need to check support opening hours for a business trip please,general,General,normal,general-4,test
+I need to check support opening hours before departure urgently,general,General,normal,general-4,test
+Please help me check support opening hours for tomorrow,general,General,normal,general-4,test
+Please help me check support opening hours for next week please,general,General,normal,general-4,test
+Please help me check support opening hours for my upcoming trip urgently,general,General,normal,general-4,test
+Please help me check support opening hours for a family holiday,general,General,normal,general-4,test
+Please help me check support opening hours for a business trip please,general,General,normal,general-4,test
+Please help me check support opening hours before departure urgently,general,General,normal,general-4,test
+I would like to check support opening hours for tomorrow,general,General,normal,general-4,test
+I would like to check support opening hours for next week please,general,General,normal,general-4,test
+I would like to check support opening hours for my upcoming trip urgently,general,General,normal,general-4,test
+I would like to check support opening hours for a family holiday,general,General,normal,general-4,test
+I would like to check support opening hours for a business trip please,general,General,normal,general-4,test
+I would like to check support opening hours before departure urgently,general,General,normal,general-4,test
+Can I check support opening hours for tomorrow,general,General,normal,general-4,test
+Can I check support opening hours for next week please,general,General,normal,general-4,test
+Can I check support opening hours for my upcoming trip urgently,general,General,normal,general-4,test
+Can I check support opening hours for a family holiday,general,General,normal,general-4,test
+Can I check support opening hours for a business trip please,general,General,normal,general-4,test
+Can I check support opening hours before departure urgently,general,General,normal,general-4,test

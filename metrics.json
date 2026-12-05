@@ -1,0 +1,548 @@
+{
+  "comparison": {
+    "baseline_v1 (word 1-2g, v1 data)": {
+      "v1_test": {
+        "accuracy": 0.375,
+        "macro_f1": 0.2917
+      },
+      "challenge": {
+        "accuracy": 0.6,
+        "macro_f1": 0.6342
+      }
+    },
+    "word_only (v2 data)": {
+      "v2_test": {
+        "accuracy": 0.6406,
+        "macro_f1": 0.5935
+      },
+      "v1_test": {
+        "accuracy": 0.5,
+        "macro_f1": 0.4563
+      },
+      "challenge": {
+        "accuracy": 0.8125,
+        "macro_f1": 0.8125
+      }
+    },
+    "word_char (v2 data)": {
+      "v2_test": {
+        "accuracy": 0.7734,
+        "macro_f1": 0.76
+      },
+      "v1_test": {
+        "accuracy": 0.65,
+        "macro_f1": 0.6561
+      },
+      "challenge": {
+        "accuracy": 0.8875,
+        "macro_f1": 0.8903
+      }
+    },
+    "hybrid (v2 data)": {
+      "v2_test": {
+        "accuracy": 1.0,
+        "macro_f1": 1.0
+      },
+      "v1_test": {
+        "accuracy": 1.0,
+        "macro_f1": 1.0
+      },
+      "challenge": {
+        "accuracy": 0.95,
+        "macro_f1": 0.9497
+      }
+    }
+  },
+  "grouped_cv_6fold": {
+    "word_only": {
+      "accuracy_mean": 0.6003,
+      "accuracy_sd": 0.1036,
+      "macro_f1_mean": 0.5834,
+      "macro_f1_sd": 0.1211,
+      "fold_accuracy": [
+        0.5234,
+        0.4427,
+        0.5781,
+        0.6667,
+        0.6979,
+        0.6927
+      ]
+    },
+    "word_char": {
+      "accuracy_mean": 0.6619,
+      "accuracy_sd": 0.0902,
+      "macro_f1_mean": 0.642,
+      "macro_f1_sd": 0.1064,
+      "fold_accuracy": [
+        0.5625,
+        0.5365,
+        0.7214,
+        0.7344,
+        0.6771,
+        0.7396
+      ]
+    },
+    "hybrid": {
+      "accuracy_mean": 0.9878,
+      "accuracy_sd": 0.0298,
+      "macro_f1_mean": 0.9872,
+      "macro_f1_sd": 0.0315,
+      "fold_accuracy": [
+        1.0,
+        1.0,
+        0.9271,
+        1.0,
+        1.0,
+        1.0
+      ]
+    }
+  },
+  "threshold": 0.65,
+  "threshold_utility_curve_oof": [
+    {
+      "threshold": 0.15,
+      "utility": 1728,
+      "coverage": 1.0
+    },
+    {
+      "threshold": 0.2,
+      "utility": 1728,
+      "coverage": 1.0
+    },
+    {
+      "threshold": 0.25,
+      "utility": 1728,
+      "coverage": 1.0
+    },
+    {
+      "threshold": 0.3,
+      "utility": 1728,
+      "coverage": 1.0
+    },
+    {
+      "threshold": 0.35,
+      "utility": 1728,
+      "coverage": 1.0
+    },
+    {
+      "threshold": 0.4,
+      "utility": 1728,
+      "coverage": 1.0
+    },
+    {
+      "threshold": 0.45,
+      "utility": 1740,
+      "coverage": 0.996875
+    },
+    {
+      "threshold": 0.5,
+      "utility": 1781,
+      "coverage": 0.9807291666666667
+    },
+    {
+      "threshold": 0.55,
+      "utility": 1824,
+      "coverage": 0.96875
+    },
+    {
+      "threshold": 0.6,
+      "utility": 1846,
+      "coverage": 0.9630208333333333
+    },
+    {
+      "threshold": 0.65,
+      "utility": 1848,
+      "coverage": 0.9625
+    },
+    {
+      "threshold": 0.7,
+      "utility": 1848,
+      "coverage": 0.9625
+    },
+    {
+      "threshold": 0.75,
+      "utility": 1847,
+      "coverage": 0.9619791666666667
+    },
+    {
+      "threshold": 0.8,
+      "utility": 1826,
+      "coverage": 0.9510416666666667
+    },
+    {
+      "threshold": 0.85,
+      "utility": 1795,
+      "coverage": 0.9348958333333334
+    },
+    {
+      "threshold": 0.9,
+      "utility": 1753,
+      "coverage": 0.9130208333333333
+    }
+  ],
+  "coverage_curve_test": [
+    {
+      "threshold": 0.15,
+      "coverage": 1.0,
+      "auto_accuracy": 1.0
+    },
+    {
+      "threshold": 0.2,
+      "coverage": 1.0,
+      "auto_accuracy": 1.0
+    },
+    {
+      "threshold": 0.25,
+      "coverage": 0.9973958333333334,
+      "auto_accuracy": 1.0
+    },
+    {
+      "threshold": 0.3,
+      "coverage": 0.984375,
+      "auto_accuracy": 1.0
+    },
+    {
+      "threshold": 0.35,
+      "coverage": 0.96875,
+      "auto_accuracy": 1.0
+    },
+    {
+      "threshold": 0.4,
+      "coverage": 0.9453125,
+      "auto_accuracy": 1.0
+    },
+    {
+      "threshold": 0.45,
+      "coverage": 0.9375,
+      "auto_accuracy": 1.0
+    },
+    {
+      "threshold": 0.5,
+      "coverage": 0.9375,
+      "auto_accuracy": 1.0
+    },
+    {
+      "threshold": 0.55,
+      "coverage": 0.9192708333333334,
+      "auto_accuracy": 1.0
+    },
+    {
+      "threshold": 0.6,
+      "coverage": 0.875,
+      "auto_accuracy": 1.0
+    },
+    {
+      "threshold": 0.65,
+      "coverage": 0.8229166666666666,
+      "auto_accuracy": 1.0
+    },
+    {
+      "threshold": 0.7,
+      "coverage": 0.8125,
+      "auto_accuracy": 1.0
+    },
+    {
+      "threshold": 0.75,
+      "coverage": 0.8125,
+      "auto_accuracy": 1.0
+    },
+    {
+      "threshold": 0.8,
+      "coverage": 0.8125,
+      "auto_accuracy": 1.0
+    },
+    {
+      "threshold": 0.85,
+      "coverage": 0.8125,
+      "auto_accuracy": 1.0
+    },
+    {
+      "threshold": 0.9,
+      "coverage": 0.8125,
+      "auto_accuracy": 1.0
+    }
+  ],
+  "final_test": {
+    "report": {
+      "amendment": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 48.0
+      },
+      "baggage": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 48.0
+      },
+      "booking": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 48.0
+      },
+      "cancellation": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 48.0
+      },
+      "disruption": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 48.0
+      },
+      "documents": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 48.0
+      },
+      "general": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 48.0
+      },
+      "refund": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 48.0
+      },
+      "accuracy": 1.0,
+      "macro avg": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 384.0
+      },
+      "weighted avg": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 384.0
+      }
+    },
+    "coverage": 0.8229,
+    "automatic_accuracy": 1.0,
+    "automatic_correct_fraction": 0.8229
+  },
+  "final_challenge": {
+    "report": {
+      "amendment": {
+        "precision": 1.0,
+        "recall": 0.8,
+        "f1-score": 0.8888888888888888,
+        "support": 10.0
+      },
+      "baggage": {
+        "precision": 0.9090909090909091,
+        "recall": 1.0,
+        "f1-score": 0.9523809523809523,
+        "support": 10.0
+      },
+      "booking": {
+        "precision": 1.0,
+        "recall": 0.9,
+        "f1-score": 0.9473684210526315,
+        "support": 10.0
+      },
+      "cancellation": {
+        "precision": 0.9090909090909091,
+        "recall": 1.0,
+        "f1-score": 0.9523809523809523,
+        "support": 10.0
+      },
+      "disruption": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 10.0
+      },
+      "documents": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 10.0
+      },
+      "general": {
+        "precision": 0.8333333333333334,
+        "recall": 1.0,
+        "f1-score": 0.9090909090909091,
+        "support": 10.0
+      },
+      "refund": {
+        "precision": 1.0,
+        "recall": 0.9,
+        "f1-score": 0.9473684210526315,
+        "support": 10.0
+      },
+      "accuracy": 0.95,
+      "macro avg": {
+        "precision": 0.956439393939394,
+        "recall": 0.95,
+        "f1-score": 0.9496848181058708,
+        "support": 80.0
+      },
+      "weighted avg": {
+        "precision": 0.9564393939393939,
+        "recall": 0.95,
+        "f1-score": 0.9496848181058708,
+        "support": 80.0
+      }
+    },
+    "errors": [
+      {
+        "text": "I want to fly from Kochi to London on 14 March - what flights do you have?",
+        "true": "booking",
+        "pred": "general"
+      },
+      {
+        "text": "My surname is spelt wrong on the booking - please fix it",
+        "true": "amendment",
+        "pred": "baggage"
+      },
+      {
+        "text": "Add my wife to the existing reservation and keep the same flights",
+        "true": "amendment",
+        "pred": "cancellation"
+      },
+      {
+        "text": "Can I get reimbursed for the taxi after the airline mix-up?",
+        "true": "refund",
+        "pred": "general"
+      }
+    ],
+    "routing": {
+      "manual_review_rate": 0.125,
+      "auto_routed_correct_rate": 0.875,
+      "auto_routed_wrong_rate": 0.0
+    }
+  },
+  "priority_rule_test_agreement": 1.0,
+  "latency_ms_per_message": 0.1175,
+  "latency_ms_single_analyse": 2.834,
+  "data": {
+    "v1_rows": 1200,
+    "v2_rows": 2304,
+    "challenge_rows": 80,
+    "v2_split_counts": {
+      "train": 1536,
+      "validation": 384,
+      "test": 384
+    },
+    "v2_groups": {
+      "train": [
+        "amendment-0",
+        "amendment-1",
+        "amendment-2",
+        "amendment-3",
+        "amendment-4",
+        "amendment-5",
+        "amendment-6",
+        "amendment-7",
+        "baggage-0",
+        "baggage-1",
+        "baggage-2",
+        "baggage-3",
+        "baggage-4",
+        "baggage-5",
+        "baggage-6",
+        "baggage-7",
+        "booking-0",
+        "booking-1",
+        "booking-2",
+        "booking-3",
+        "booking-4",
+        "booking-5",
+        "booking-6",
+        "booking-7",
+        "cancellation-0",
+        "cancellation-1",
+        "cancellation-2",
+        "cancellation-3",
+        "cancellation-4",
+        "cancellation-5",
+        "cancellation-6",
+        "cancellation-7",
+        "disruption-0",
+        "disruption-1",
+        "disruption-2",
+        "disruption-3",
+        "disruption-4",
+        "disruption-5",
+        "disruption-6",
+        "disruption-7",
+        "documents-0",
+        "documents-1",
+        "documents-2",
+        "documents-3",
+        "documents-4",
+        "documents-5",
+        "documents-6",
+        "documents-7",
+        "general-0",
+        "general-1",
+        "general-2",
+        "general-3",
+        "general-4",
+        "general-5",
+        "general-6",
+        "general-7",
+        "refund-0",
+        "refund-1",
+        "refund-2",
+        "refund-3",
+        "refund-4",
+        "refund-5",
+        "refund-6",
+        "refund-7"
+      ],
+      "validation": [
+        "amendment-8",
+        "amendment-9",
+        "baggage-8",
+        "baggage-9",
+        "booking-8",
+        "booking-9",
+        "cancellation-8",
+        "cancellation-9",
+        "disruption-8",
+        "disruption-9",
+        "documents-8",
+        "documents-9",
+        "general-8",
+        "general-9",
+        "refund-8",
+        "refund-9"
+      ],
+      "test": [
+        "amendment-10",
+        "amendment-11",
+        "baggage-10",
+        "baggage-11",
+        "booking-10",
+        "booking-11",
+        "cancellation-10",
+        "cancellation-11",
+        "disruption-10",
+        "disruption-11",
+        "documents-10",
+        "documents-11",
+        "general-10",
+        "general-11",
+        "refund-10",
+        "refund-11"
+      ]
+    },
+    "v1_test_leakage_rows": 0,
+    "features": {
+      "word": 694,
+      "char": 2484,
+      "concepts": 8
+    }
+  }
+}

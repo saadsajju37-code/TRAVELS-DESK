@@ -1,0 +1,81 @@
+text,intent
+I want to fly from Kochi to London on 14 March - what flights do you have?,booking
+Can you get me two seats on the cheapest flight to Dubai next Friday?,booking
+Looking to purchase return tickets Manchester to Malaga for 3 people,booking
+do you have any availability on the evening flight to Singapore,booking
+Please book me on the first train to Edinburgh tomorrow morning,booking
+How much would a business class ticket to New York cost?,booking
+I'd like to reserve a hotel and flight package for our honeymoon,booking
+Need a one way ticket to Bangalore asap,booking
+Could you hold 4 seats for a school trip in June?,booking
+what are the fares for kids under 12 to Paris,booking
+I need to move my flight from the 12th to the 15th,amendment
+Can my return date be pushed back by a week?,amendment
+My surname is spelt wrong on the booking - please fix it,amendment
+Is it possible to upgrade my seat to premium economy?,amendment
+Please switch my departure airport from Gatwick to Heathrow,amendment
+We want to travel earlier - can you change the outbound to Monday,amendment
+Add my wife to the existing reservation and keep the same flights,amendment
+can I amend the passenger name on ticket 4471,amendment
+I'd like to rebook for a later date because of work,amendment
+Please update my itinerary to include a stop in Doha,amendment
+Please cancel my trip to Rome - I am no longer travelling,cancellation
+I don't need the hotel anymore so cancel it please,cancellation
+How do I cancel booking ref TD8821?,cancellation
+We have decided to call off the holiday entirely,cancellation
+Kindly terminate the reservation made under my name,cancellation
+I want to withdraw from the group tour,cancellation
+Cancel both tickets for the Glasgow flight,cancellation
+Please void the ticket I bought yesterday by mistake,cancellation
+we will not be going anymore please cancel everything,cancellation
+Can I drop the return part of my journey?,cancellation
+When will I get my money back for the cancelled hotel?,refund
+I was charged twice for the same booking - please refund one,refund
+It has been 3 weeks and my refund still has not arrived,refund
+Can I get reimbursed for the taxi after the airline mix-up?,refund
+How long does a refund take to reach my card?,refund
+I paid a deposit - is it refundable?,refund
+Please send the compensation for my denied boarding to my account,refund
+Where is my refund for booking TD1209?,refund
+I'd prefer cash back rather than a voucher,refund
+The payment went through but the trip was cancelled - I want my money returned,refund
+My suitcase never arrived in Toronto,baggage
+How many kg can I check in on a domestic flight?,baggage
+Can I bring my golf clubs on the plane?,baggage
+The airline damaged my bag - who do I claim from?,baggage
+Is a backpack allowed as hand luggage?,baggage
+I want to add an extra 23kg bag to my booking,baggage
+lost luggage at heathrow what do i do,baggage
+How much is the fee for an overweight suitcase?,baggage
+My luggage was sent to the wrong city,baggage
+Can I carry a guitar in the cabin?,baggage
+Do Indian citizens need a visa for Thailand?,documents
+My passport expires in 4 months - can I still travel to Spain?,documents
+What documents does my child need to fly alone?,documents
+Do I need a transit visa for a layover in Frankfurt?,documents
+How do I apply for a Schengen visa?,documents
+Is the UK ETA required for my trip?,documents
+Which vaccination certificates are needed for Kenya?,documents
+Can I travel with an expired residence permit?,documents
+What entry requirements does Australia have right now?,documents
+Do I need my passport for a flight to Ireland from London?,documents
+My flight has been delayed by 6 hours and nobody is helping,disruption
+I missed my connecting flight in Doha because the first leg was late,disruption
+Our plane was diverted to Birmingham - what happens now?,disruption
+The airline just cancelled my flight and I am stuck in Rome,disruption
+We are stranded at the airport overnight with two kids,disruption
+There is a strike and all flights today are grounded,disruption
+I got bumped from an overbooked flight,disruption
+Storm warning - is my flight tomorrow still going ahead?,disruption
+The train was late so I missed the ferry,disruption
+flight delayed again what are my rights,disruption
+What time does your office open on Saturday?,general
+Where is your Calicut branch located?,general
+Can I speak to someone on the phone?,general
+What is your email address for complaints?,general
+Do you offer travel insurance?,general
+Are you open during public holidays?,general
+How can I contact your team on WhatsApp?,general
+What services does your agency provide for students?,general
+Do you have an office near the city centre?,general
+Who can I talk to about corporate travel accounts?,general
